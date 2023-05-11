@@ -1,4 +1,4 @@
-Última actualización: 05/01/2023
+Última actualización: 01/05/2023
 
 Mortuary Transporter ("MT", "nosotros", "nos" o "nuestro") opera la aplicación móvil MTS (el "Servicio").
 
