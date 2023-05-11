@@ -1,5 +1,5 @@
-* [Soporte de TF](https://github.com/ryansplan/mt/wiki/Soporte-de-TF)
-* [Assistance MT français](https://github.com/ryansplan/mt/wiki/Assistance-MT-fran%C3%A7ais)
+* [Soporte de TF](https://github.com/ryansplan/mortuarytransporter/wiki/Soporte-de-TF)
+* [Assistance MT français](https://github.com/ryansplan/mortuarytransporter/wiki/Assistance-MT-fran%C3%A7ais)
 
 
 # Welcome to the Mortuary Transporter (MT) Support Page
