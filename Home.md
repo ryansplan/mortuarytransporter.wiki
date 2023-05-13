@@ -1,1 +1,1 @@
-Welcome to the mortuarytransporter wiki!
+Welcome to the Mortuary Transporter wiki!
