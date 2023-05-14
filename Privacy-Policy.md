@@ -3,7 +3,7 @@
 
 Last updated: 05/01/2023
 
-Mortuary Transporter ("MT", "us", "we", or "our") operates the MTS mobile application (the "Service").
+Mortuary Transporter ("MT", "us", "we", or "our") operates the MT mobile application (the "Service").
 
 This page informs you of our policies regarding the collection, use, and disclosure of personal data when you use our Service and the choices you have associated with that data.
 
