@@ -1,5 +1,7 @@
 * [Política de Privacidad](https://github.com/ryansplan/mortuarytransporter/wiki/Pol%C3%ADtica-de-Privacidad)
 * [Politique de Confidentialité](https://github.com/ryansplan/mortuarytransporter/wiki/Politique-de-Confidentialit%C3%A9)
+* [隐私政策](https://github.com/ryansplan/mortuarytransporter/wiki/%E9%9A%90%E7%A7%81%E6%94%BF%E7%AD%96)
+
 
 Last updated: 05/01/2023
 
