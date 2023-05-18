@@ -2,7 +2,7 @@
 El propósito de esta página de soporte es ayudar a los usuarios a resolver problemas o encontrar respuestas a sus preguntas.
 
 # Antecedentes 
-Este formulario de transporte de cadáveres multilingüe y precreado está diseñado específicamente para profesionales del cuidado de difuntos con el fin de facilitar la comunicación y coordinación entre las partes interesadas de la industria. Disponible en inglés, español y francés, permite a los profesionales de diversas regiones lingüísticas compartir información esencial y planificar el transporte de difuntos de manera eficiente.
+Este formulario de transporte de cadáveres multilingüe y precreado está diseñado específicamente para profesionales del cuidado de difuntos con el fin de facilitar la comunicación y coordinación entre las partes interesadas de la industria. Disponible en francés, inglés, mandarín y español, permite a los profesionales de diversas regiones lingüísticas compartir información esencial y planificar el transporte de difuntos de manera eficiente.
 
 Al incorporar este formulario multilingüe adaptado a las necesidades del sector funerario, los profesionales pueden superar las barreras del idioma y la cultura, mejorando así la colaboración y la eficiencia en la gestión del transporte. Esto no solo ayuda a reducir posibles errores, sino que también garantiza un servicio más rápido, de mayor calidad y más compasivo para las familias en duelo.
 
