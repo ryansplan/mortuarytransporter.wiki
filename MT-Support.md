@@ -10,7 +10,7 @@ The purpose of this support page is to help users resolve issues or find answers
 
 ## Background
 
-This multilingual, pre-created mortuary transport form is specifically designed for deathcare professionals to facilitate communication and coordination among industry stakeholders. Available in English, Spanish, and French, it enables professionals from various linguistic regions to easily share essential information and efficiently plan deceased transport.
+This multilingual, pre-created mortuary transport form is specifically designed for deathcare professionals to facilitate communication and coordination among industry stakeholders. Available in French, English, Mandarin, and Spanish, it enables professionals from various linguistic regions to easily share essential information and efficiently plan deceased transport.
 
 By incorporating this multilingual form tailored to the needs of the funeral sector, professionals can overcome language and cultural barriers, thereby improving collaboration and efficiency in transport management. This not only helps reduce potential errors but also ensures faster, higher quality, and more compassionate service for bereaved families.
 
