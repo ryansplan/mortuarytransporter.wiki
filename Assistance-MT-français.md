@@ -2,7 +2,7 @@
 Le but de cette page d'assistance est d'aider les utilisateurs à résoudre les problèmes ou à trouver des réponses à leurs questions.
 
 # Contexte
-Ce formulaire de transport mortuaire multilingue, pré-créé et conçu spécifiquement pour les professionnels des soins funéraires, facilite la communication et la coordination entre les intervenants du secteur. Disponible en anglais, espagnol et français, il permet aux professionnels de diverses régions linguistiques de partager facilement des informations essentielles et de planifier efficacement le transport des défunts.
+Ce formulaire de transport mortuaire multilingue, pré-créé et conçu spécifiquement pour les professionnels des soins funéraires, facilite la communication et la coordination entre les intervenants du secteur. Disponible en français, anglais, mandarin et espagnol, il permet aux professionnels de diverses régions linguistiques de partager facilement des informations essentielles et de planifier efficacement le transport des défunts.
 
 En intégrant ce formulaire multilingue et adapté aux besoins du secteur funéraire, les professionnels peuvent surmonter les obstacles linguistiques et culturels, améliorant ainsi la collaboration et l'efficacité de la gestion des transports. Cela permet non seulement de réduire les erreurs potentielles, mais aussi de garantir un service plus rapide, de meilleure qualité et plus attentionné pour les familles endeuillées.
 
