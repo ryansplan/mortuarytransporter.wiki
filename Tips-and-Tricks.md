@@ -164,6 +164,30 @@ It's crucial that the dignity and respect for the deceased are upheld in all asp
 
 <details>
 
+<summary> <b> If the mortuary transporter is alone: (click to expand/collapse) </b> </summary> <br>
+
+If the mortuary transporter is alone, the task becomes more challenging, but it is still possible with careful planning and the right tools. Here are a few tips:
+
+> Use Equipment: Tools like stair stretchers, slide sheets, or moving blankets can be helpful even for one person. If you have a sturdy, adjustable stretcher with wheels that can be maneuvered easily, this might be the best tool to use. Some stretchers come with a locking mechanism that can provide some control when moving down the stairs.
+
+> Plan Your Route: If you have the opportunity to inspect the environment before moving the body, do so. Find the path of least resistance – look for fewer stairs, wider doorways, less clutter, etc.
+
+> Leverage Physics: Use the principle of leverage to your advantage. Position the body as close as possible to your center of gravity when lifting or moving it.
+
+> Move Slowly and Carefully: It's not a race. Moving too quickly can cause mistakes or accidents. Be methodical and take your time.
+
+> Call for Help: If possible, arrange for someone to help you, even if it's just for that particular task of moving the body up or down the stairs. This could be a colleague, a family member of the deceased who is capable and willing to help, or another professional in a related field who might be available to assist.
+
+> Use Proper Body Mechanics: Protect yourself from injury by using good lifting techniques. Bend at your knees, not at your waist. Keep your back straight and try to carry the load as close to your body as possible.
+
+Remember, it's essential to maintain the dignity of the deceased and respect for the family's property throughout the process. If moving the body alone proves too difficult or risky, it's always better to wait and ask for assistance rather than risking potential harm to oneself or damage to the body or property.
+
+</details>
+
+
+
+<details>
+
 <summary> <b> Hygiene and Safety Practices: (click to expand/collapse) </b> </summary> <br>
 
 
