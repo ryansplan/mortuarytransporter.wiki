@@ -105,7 +105,7 @@ Remember, every situation will be unique, and the most important thing is to han
 
 <details>
 
-<summary> <b> Transporting Bodies Up or Down Stairs: (click to expand/collapse) </b> </summary> <br>
+<summary> <b> Transporting Bodies Up or Down Stairs (and even alone): (click to expand/collapse) </b> </summary> <br>
 
 Moving a body up or down stairs can indeed be a challenging task, but it is often a necessary one in the field of mortuary transport. Here are some practical strategies and creative solutions that may help:
 
@@ -142,7 +142,6 @@ Moving a body up or down stairs single-handedly is a particularly difficult task
 <details>
 
 <summary> <b> Handling Different Body Sizes and Types: (click to expand/collapse) </b> </summary> <br>
-
 
 **Large and Fragile Bodies:**
 Moving a very large and fragile body alone is indeed a significant challenge. Here are a few creative ideas for such situations:
