@@ -164,7 +164,7 @@ It's crucial that the dignity and respect for the deceased are upheld in all asp
 
 <details>
 
-<summary> <b> If the mortuary transporter is alone: (click to expand/collapse) </b> </summary> <br>
+<summary> <b> If the Mortuary Transporter is Alone: (click to expand/collapse) </b> </summary> <br>
 
 If the mortuary transporter is alone, the task becomes more challenging, but it is still possible with careful planning and the right tools. Here are a few tips:
 
@@ -183,7 +183,6 @@ If the mortuary transporter is alone, the task becomes more challenging, but it 
 Remember, it's essential to maintain the dignity of the deceased and respect for the family's property throughout the process. If moving the body alone proves too difficult or risky, it's always better to wait and ask for assistance rather than risking potential harm to oneself or damage to the body or property.
 
 </details>
-
 
 
 <details>
