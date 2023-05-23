@@ -87,6 +87,20 @@ Remember, each case may be unique and may require a different approach based on 
 
 <summary> <b> Avoiding Skin Creasing: (click to expand/collapse) </b> </summary> <br>
 
+Skin creasing in the deceased can be the result of the body's weight pressing against a firm surface for an extended period. It's often unavoidable, especially if a body has been in one position for some time. However, there are a few ways mortuary transporters can prevent further skin creasing during the transport process:
+
+> Careful Positioning: Avoid putting pressure on areas that already show signs of skin creasing. This may involve strategic use of padding or positioning the body in a way that avoids further pressure on these areas.
+
+> Use of Padding: Soft padding materials can be used to help distribute the body's weight more evenly, thus minimizing the chances of further creasing. The padding could be in the form of specialized cushions, soft blankets, or foam padding.
+
+> Respectful Handling: As always, careful and respectful handling of the body can help minimize any additional harm. This means moving the body slowly and gently, and ensuring that all actions are carried out with care.
+
+> Proper Body Support: Using equipment like body boards or stretchers that are designed to support and distribute the weight of the body can also help prevent further skin creasing.
+
+> Repositioning During Long Transports: If the transport involves a long journey, consider repositioning the body at intervals to avoid pressure on one area for an extended period.
+
+Remember, every situation will be unique, and the most important thing is to handle the deceased with the utmost respect and care. This means being patient, gentle, and considerate in all actions related to the body's handling and transport.
+
 
 
 </details>
