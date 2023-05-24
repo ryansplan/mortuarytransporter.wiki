@@ -57,6 +57,8 @@ When dealing with deceased bodies, especially those that are decomposed or prese
 
 >>>Nitrile Gloves: Nitrile gloves are a good choice for mortuary workers as they are resistant to a wide range of chemicals and are less likely to puncture or tear than latex gloves. They are also a suitable option for people with latex allergies.
 
+>>>No-slip gloves: Also known as grip gloves, are a type of hand protection that includes a specially designed surface to improve the user's grip. This is especially useful in environments where items being handled may be wet, oily, or otherwise slippery. The enhanced grip can also help reduce hand fatigue because less force is required to hold objects securely. No-slip gloves come in various materials, including rubber, latex, nitrile, and leather, among others. The choice of material typically depends on the intended use and the specific hazards present in the work environment. In the context of handling deceased bodies, no-slip gloves could potentially help prevent unintentional movement or slippage when lifting or transporting the body. However, it's important to keep in mind that the gloves would still need to meet relevant safety standards for protection against biohazards. 
+
 >>>Thickness: Consider the thickness of the gloves. Thicker gloves offer better protection, but can compromise dexterity. In general, gloves used in this context should be of a higher thickness than standard medical examination gloves.
 
 >>>Size: The gloves should fit well. Loose gloves can reduce dexterity and increase the chances of accidents, while gloves that are too tight may tear easily.
