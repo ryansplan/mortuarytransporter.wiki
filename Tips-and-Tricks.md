@@ -188,6 +188,25 @@ Remember, it's essential to maintain the dignity of the deceased and respect for
 
 <summary> <b> Hygiene and Safety Practices: (click to expand/collapse) </b> </summary> <br>
 
+* **Use Personal Protective Equipment (PPE):** Transporters should always wear appropriate PPE, including gloves, face shields or goggles, masks, and possibly gowns or protective suits. This helps to prevent contact with any bodily fluids and protects against potential infection.
+
+* **Proper Hand Hygiene:** This involves washing hands thoroughly with soap and water before and after handling a body, even when gloves have been worn. Hand sanitizers with at least 60% alcohol can be used if soap and water are not readily available.
+
+* **Disinfection of Equipment and Vehicle:** Regular cleaning and disinfecting of all equipment used, including the transport vehicle, is crucial. This includes stretchers, body bags, and other tools. Use EPA-approved disinfectants and follow the instructions on the label.
+
+* **Safe Handling of Sharps:** If the job involves handling sharps (needles, scalpel blades, etc.), they should be handled carefully to prevent accidental puncture or cuts.
+
+* **Proper Body Handling:** Bodies should be handled with utmost care and respect. When possible, avoid moving the body more than necessary to prevent disturbing the body and potential spread of infection.
+
+* **Vaccinations:** Ensure you're up-to-date with all necessary vaccinations, such as Hepatitis B, influenza, and any others recommended for health care professionals.
+
+* **Ventilation:** If possible, ensure good ventilation in the area where the body is being handled.
+
+* **Mind Mental Health:** This role can be emotionally challenging. Ensuring good mental health practices, including debriefing, counseling if needed, and appropriate rest and self-care is important.
+
+* **Training:** Regular training and staying updated on best practices related to safety and hygiene in the handling and transport of bodies is key.
+
+Every situation is unique, and the appropriate safety measures may vary depending on the specific circumstances of the deceased, such as cause of death or level of decomposition. Always follow local laws and guidelines, as well as professional ethical standards.
 
 
 </details>
