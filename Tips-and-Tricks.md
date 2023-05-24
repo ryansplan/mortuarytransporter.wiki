@@ -188,6 +188,8 @@ Remember, it's essential to maintain the dignity of the deceased and respect for
 
 <summary> <b> Hygiene and Safety Practices: (click to expand/collapse) </b> </summary> <br>
 
+Here are some key hygienic and safety practices for mortuary transporters:
+
 * **Use Personal Protective Equipment (PPE):** Transporters should always wear appropriate PPE, including gloves, face shields or goggles, masks, and possibly gowns or protective suits. This helps to prevent contact with any bodily fluids and protects against potential infection.
 
 * **Proper Hand Hygiene:** This involves washing hands thoroughly with soap and water before and after handling a body, even when gloves have been worn. Hand sanitizers with at least 60% alcohol can be used if soap and water are not readily available.
