@@ -63,7 +63,7 @@ Al tratar con cuerpos fallecidos, especialmente aquellos que están descompuesto
 
 * Doble Guantes: En situaciones con alto riesgo de contaminación, usar dos pares de guantes puede proporcionar una capa extra de protección. Si el par externo se ve comprometido, el par interno puede proporcionar seguridad adicional.
 
-* Recuerde que los guantes son solo una parte del EPP necesario para los trabajadores mortuorios. Otros equipos, como ropa de protección, protectores faciales, máscaras y botas, también deben ser considerados en función de la tarea específica y los riesgos potenciales involucrados.
+Recuerde que los guantes son solo una parte del EPP necesario para los trabajadores mortuorios. Otros equipos, como ropa de protección, protectores faciales, máscaras y botas, también deben ser considerados en función de la tarea específica y los riesgos potenciales involucrados.
 
 * Levantamiento Correcto: Siempre utilice técnicas de levantamiento correctas. Esto implica utilizar las piernas, no la espalda, para hacer el levantamiento pesado. Cuando sea posible, utilice más mano de obra o dispositivos de elevación para mover el cuerpo.
 
