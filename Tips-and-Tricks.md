@@ -198,7 +198,7 @@ Remember, it's essential to maintain the dignity of the deceased and respect for
 
 * **Proper Body Handling:** Bodies should be handled with utmost care and respect. When possible, avoid moving the body more than necessary to prevent disturbing the body and potential spread of infection.
 
-* **Vaccinations:** Ensure you're up-to-date with all necessary vaccinations, such as Hepatitis B, influenza, and any others recommended for health care professionals.
+* **Vaccinations:** Ensure you're up-to-date with all necessary vaccinations, such as Hepatitis B, tetanus, influenza, and any others recommended for health care professionals.
 
 * **Ventilation:** If possible, ensure good ventilation in the area where the body is being handled.
 
