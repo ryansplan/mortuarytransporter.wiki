@@ -223,7 +223,7 @@ Separating a severely decomposed body that has melded with the floor due to high
 
 * Consider Flooring Material: The type of flooring material can impact how the body can be separated. For instance, carpet might have to be cut away and disposed of properly.
 
-* Coordinate with Cleanup Services: In some cases, professional cleanup services or a biohazard remediation company may need to be involved. They have special training and tools to handle these types of situations and can ensure safe and thorough cleanup.
+* Coordinate with Biohazard Cleanup Services: In some cases, professional biohazard cleanup services or a biohazard remediation company may need to be involved. They have special training and tools to handle these types of situations and can ensure safe and thorough cleanup.
 
 * Maintain Respect: As always, the task should be done with the utmost respect and dignity for the deceased.
 
