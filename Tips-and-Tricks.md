@@ -183,6 +183,13 @@ Remember, it's essential to maintain the dignity of the deceased and respect for
 
 </details>
 
+<details>
+
+<summary> <b> Handling and Transporting Bodies in Hot Climates: (click to expand/collapse) </b> </summary> <br>
+
+
+</details>
+
 
 <details>
 
