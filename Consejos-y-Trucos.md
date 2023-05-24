@@ -81,6 +81,23 @@ Nota: Es importante consultar con profesionales de la industria y seguir las reg
 
 </details>
 
+<details>
+<summary> <b> Evitar el Plegado de la Piel: (haga clic para expandir/colapsar) </b> </summary> <br>
+El plegado de la piel en el fallecido puede ser el resultado del peso del cuerpo presionando contra una superficie firme durante un período prolongado. A menudo es inevitable, especialmente si un cuerpo ha estado en una posición durante algún tiempo. Sin embargo, hay algunas formas en las que los transportistas de la morgue pueden prevenir un mayor plegado de la piel durante el proceso de transporte:
+
+* Posicionamiento Cuidadoso: Evite poner presión en áreas que ya muestran signos de plegado de la piel. Esto puede implicar el uso estratégico de acolchado o posicionamiento del cuerpo de una manera que evite una mayor presión en estas áreas.
+
+* Uso de Acolchado: Los materiales de acolchado suave se pueden usar para ayudar a distribuir el peso del cuerpo de manera más uniforme, minimizando así las posibilidades de un mayor plegado. El acolchado podría estar en forma de cojines especializados, mantas suaves o acolchado de espuma.
+
+* Manejo Respetuoso: Como siempre, el manejo cuidadoso y respetuoso del cuerpo puede ayudar a minimizar cualquier daño adicional. Esto significa mover el cuerpo lentamente y suavemente, y asegurarse de que todas las acciones se realicen con cuidado.
+
+* Soporte Adecuado para el Cuerpo: El uso de equipos como tablas para cuerpos o camillas que están diseñadas para soportar y distribuir el peso del cuerpo también puede ayudar a prevenir un mayor plegado de la piel.
+
+* Reposicionamiento Durante Transportes Largos: Si el transporte implica un viaje largo, considere reposicionar el cuerpo a intervalos para evitar la presión en un área durante un período prolongado.
+
+* Recuerde, cada situación será única, y lo más importante es manejar al fallecido con el máximo respeto y cuidado. Esto significa ser paciente, gentil y considerado en todas las acciones relacionadas con el manejo y transporte del cuerpo.
+
+</details>
 
 
 
