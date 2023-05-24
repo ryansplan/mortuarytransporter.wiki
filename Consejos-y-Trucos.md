@@ -95,7 +95,7 @@ El plegado de la piel en el fallecido puede ser el resultado del peso del cuerpo
 
 * Reposicionamiento Durante Transportes Largos: Si el transporte implica un viaje largo, considere reposicionar el cuerpo a intervalos para evitar la presión en un área durante un período prolongado.
 
-* Recuerde, cada situación será única, y lo más importante es manejar al fallecido con el máximo respeto y cuidado. Esto significa ser paciente, gentil y considerado en todas las acciones relacionadas con el manejo y transporte del cuerpo.
+Recuerde, cada situación será única, y lo más importante es manejar al fallecido con el máximo respeto y cuidado. Esto significa ser paciente, gentil y considerado en todas las acciones relacionadas con el manejo y transporte del cuerpo.
 
 </details>
 
