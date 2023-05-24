@@ -59,11 +59,9 @@ Al tratar con cuerpos fallecidos, especialmente aquellos que están descompuesto
 
 * Tamaño: Los guantes deben ajustarse bien. Los guantes sueltos pueden reducir la destreza e incrementar las posibilidades de accidentes, mientras que los guantes demasiado ajustados pueden romperse fácilmente.
 
-* Guantes con Puño Largo: Los guantes con puño
+* Guantes con Puño Largo: Largo los guantes con puños largos proporcionan protección adicional al cubrir la muñeca y el antebrazo inferior. Esto puede ser particularmente útil al tratar con posibles salpicaduras de fluidos.
 
-* Largo: Los guantes con puños largos proporcionan protección adicional al cubrir la muñeca y el antebrazo inferior. Esto puede ser particularmente útil al tratar con posibles salpicaduras de fluidos.
-
-* Doble Guanteo: En situaciones con alto riesgo de contaminación, usar dos pares de guantes puede proporcionar una capa extra de protección. Si el par externo se ve comprometido, el par interno puede proporcionar seguridad adicional.
+* Doble Guantes: En situaciones con alto riesgo de contaminación, usar dos pares de guantes puede proporcionar una capa extra de protección. Si el par externo se ve comprometido, el par interno puede proporcionar seguridad adicional.
 
 * Recuerde que los guantes son solo una parte del EPP necesario para los trabajadores mortuorios. Otros equipos, como ropa de protección, protectores faciales, máscaras y botas, también deben ser considerados en función de la tarea específica y los riesgos potenciales involucrados.
 
