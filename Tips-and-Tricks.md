@@ -219,6 +219,8 @@ Separating a severely decomposed body that has melded with the floor due to high
 
 * Assess the Situation: Determine the extent of decomposition and how much the body has merged with the floor. If the body has melted into the floor, it might not be possible to retrieve it intact.
 
+* Use your Fingers: Wearing protective nitrile gloves, gently peel the decomposition off the surface with your fingers. 
+
 * Use Appropriate Tools: Sharp, heavy-duty spatulas, and similar tools can be used to carefully try and separate the body from the floor. Use these tools to gently and slowly lift the body from the floor, starting from the edges.
 
 * Consider Flooring Material: The type of flooring material can impact how the body can be separated. For instance, carpet might have to be cut away and disposed of properly.
