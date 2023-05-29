@@ -133,6 +133,26 @@ Busque Ayuda Si Es Posible: Incluso si es un transeúnte o vecino, no dude en pe
 
 </details>
 
+<details>
+<summary> <b> Manejo de diferentes tamaños y tipos de cuerpos: (haga clic para expandir/contraer) </b> </summary> <br>
+
+**Cuerpos Grandes y Frágiles:**
+
+Mover un cuerpo muy grande y frágil solo es ciertamente un desafío significativo. Aquí hay algunas ideas creativas para tales situaciones:
+
+* Ayudas mecánicas: Se podría usar un equipo especializado, como un sistema de elevación motorizado, para manejar cargas más pesadas de manera segura. Esto requeriría un esfuerzo físico mínimo por parte del transportista y minimizaría el riesgo de lesiones tanto para el transportista como de posibles daños al cuerpo.
+
+* Sistema de rodillos inflables: Se podrían colocar rodillos inflables, similares a una serie de globos alargados, debajo del cuerpo. Una vez inflados, estos rodillos levantarían el cuerpo de la superficie, permitiendo que se mueva con fricción mínima.
+
+* Camilla hidráulica: Una camilla hidráulica podría ayudar a una sola persona a levantar un cuerpo pesado de manera segura. Una vez que el cuerpo está en la camilla, se podría activar el sistema hidráulico para elevar fácilmente la camilla a la altura deseada.
+
+* Bolsa de cuerpo modular: Una bolsa para cadáveres diseñada con secciones modulares incorporadas que se pueden inflar o desinflar según sea necesario. Al mover un cuerpo grande y frágil, las secciones podrían inflarse parcialmente para proporcionar un cojín de apoyo que distribuye uniformemente el peso del cuerpo, reduciendo los puntos de presión y el riesgo de daño durante el movimiento. Una vez que el cuerpo está en posición en una camilla o en el vehículo de transporte, las secciones podrían inflarse completamente para asegurar el cuerpo en su lugar.
+
+* Camilla autopropulsada: Este dispositivo podría estar alimentado por un motor eléctrico silencioso y controlado con un control remoto simple o una aplicación en el teléfono del transportista. Esto permitiría al transportista centrarse en guiar el cuerpo de manera segura, sin la tensión de empujar o tirar de un peso pesado.
+
+* Es crucial que se mantenga la dignidad y el respeto por el fallecido en todos los aspectos de estas operaciones, por lo que cualquier equipo o métodos utilizados deben cumplir con los estándares éticos y profesionales. También es importante tener en cuenta que, si bien estas ideas podrían ayudar a abordar el problema, cada una requeriría un mayor desarrollo, pruebas y posiblemente la aprobación regulatoria antes de que se pueda implementar en la práctica.
+
+</details>
 
 
 
