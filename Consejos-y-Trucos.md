@@ -154,5 +154,24 @@ Mover un cuerpo muy grande y frágil solo es ciertamente un desafío significati
 
 </details>
 
+<details>
+<summary> <b> Si el transportista de la funeraria está solo: (haga clic para expandir/contraer) </b> </summary> <br>
+Si el transportista de la funeraria está solo, la tarea se vuelve más desafiante, pero aún es posible con una planificación cuidadosa y las herramientas correctas. Aquí hay algunos consejos:
+
+* Usa Equipamiento: Herramientas como camillas para escaleras, sábanas deslizantes o mantas para mover pueden ser útiles incluso para una sola persona. Si tienes una camilla resistente y ajustable con ruedas que se pueda manejar fácilmente, esta podría ser la mejor herramienta para usar. Algunas camillas vienen con un mecanismo de bloqueo que puede proporcionar cierto control al moverse por las escaleras.
+
+* Planifica Tu Ruta: Si tienes la oportunidad de inspeccionar el entorno antes de mover el cuerpo, hazlo. Encuentra el camino de menor resistencia, busca menos escaleras, puertas más anchas, menos desorden, etc.
+
+* Aprovecha la Física: Usa el principio de la palanca a tu favor. Posiciona el cuerpo lo más cerca posible de tu centro de gravedad al levantarlo o moverlo.
+
+* Muévete Lentamente y con Cuidado: No es una carrera. Moverse demasiado rápido puede causar errores o accidentes. Sé metódico y tómate tu tiempo.
+
+* Pide Ayuda: Si es posible, organiza que alguien te ayude, incluso si es solo para esa tarea particular de mover el cuerpo por las escaleras. Esto podría ser un colega, un familiar del fallecido que sea capaz y esté dispuesto a ayudar, u otro profesional en un campo relacionado que podría estar disponible para ayudar.
+
+* Usa la Mecánica Corporal Adecuada: Protégete de las lesiones utilizando buenas técnicas de levantamiento. Dóblate por las rodillas, no por la cintura. Mantén la espalda recta e intenta llevar la carga lo más cerca posible de tu cuerpo.
+
+Recuerda, es esencial mantener la dignidad del fallecido y el respeto por la propiedad de la familia durante todo el proceso. Si mover el cuerpo solo resulta demasiado difícil o arriesgado, siempre es mejor esperar y pedir ayuda en lugar de arriesgarse a posibles daños a uno mismo o al cuerpo o la propiedad.
+
+</details>
 
 
