@@ -4,6 +4,8 @@ A dedicated resource guide for mortuary transporters.
 
 Una guía de recursos dedicada para transportadores de funeraria: [Consejos y Trucos para Transportistas Mortuorios](https://github.com/ryansplan/mortuarytransporter/wiki/Consejos-y-Trucos)
 
+为殡仪馆运输工提供的专用资源指南: [殡仪运输工的技巧和窍门](https://github.com/ryansplan/mortuarytransporter/wiki/%E6%8A%80%E5%B7%A7%E5%92%8C%E7%AA%8D%E9%97%A8)
+
 <details>
 
 <summary> <b> Families: (click to expand/collapse) </b> </summary> <br>
