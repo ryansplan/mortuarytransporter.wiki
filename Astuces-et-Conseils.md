@@ -154,3 +154,23 @@ Corps Grands et Fragiles :
 Il est crucial que la dignité et le respect pour le défunt soient respectés dans tous les aspects de ces opérations, donc tout équipement ou méthode utilisé doit répondre aux normes éthiques et professionnelles. Il est également important de noter que bien que ces idées pourraient aider à résoudre le problème, chacune d'entre elles nécessiterait un développement, des tests et éventuellement une approbation réglementaire supplémentaires avant de pouvoir être mise en pratique.
 
 </details>
+
+<details>
+<summary> <b> Si le Transporteur Mortuaire est Seul : (cliquez pour déplier/réduire) </b> </summary> <br>
+Si le transporteur mortuaire est seul, la tâche devient plus complexe, mais elle reste possible avec une planification soigneuse et les bons outils. Voici quelques conseils :
+
+* Utilisez des Équipements : Des outils tels que les brancards d'escalier, les draps de glissement ou les couvertures de déménagement peuvent être utiles même pour une seule personne. Si vous avez un brancard robuste et réglable avec des roues qui peuvent être facilement manœuvrées, cela pourrait être le meilleur outil à utiliser. Certains brancards sont dotés d'un mécanisme de verrouillage qui peut offrir un certain contrôle lors de la descente des escaliers.
+
+* Planifiez Votre Itinéraire : Si vous avez l'opportunité d'inspecter l'environnement avant de déplacer le corps, faites-le. Trouvez le chemin de la moindre résistance - cherchez moins d'escaliers, des portes plus larges, moins d'encombrement, etc.
+
+* Utilisez la Physique : Utilisez le principe du levier à votre avantage. Positionnez le corps le plus près possible de votre centre de gravité lorsque vous le soulevez ou le déplacez.
+
+* Déplacez-vous Lentement et Prudemment : Ce n'est pas une course. Bouger trop vite peut causer des erreurs ou des accidents. Soyez méthodique et prenez votre temps.
+
+* Appelez à l'Aide : Si possible, organisez-vous pour que quelqu'un vous aide, même s'il s'agit juste de cette tâche particulière de déplacer le corps en haut ou en bas des escaliers. Cela pourrait être un collègue, un membre de la famille du défunt capable et désireux d'aider, ou un autre professionnel d'un domaine connexe qui pourrait être disponible pour aider.
+
+* Utilisez les Bonnes Mécaniques Corporelles : Protégez-vous des blessures en utilisant de bonnes techniques de levage. Pliez-vous au niveau de vos genoux, pas à la taille. Gardez le dos droit et essayez de porter la charge aussi près que possible de votre corps.
+
+Rappelez-vous, il est essentiel de maintenir la dignité du défunt et le respect de la propriété de la famille tout au long du processus. Si le déplacement du corps seul s'avère trop difficile ou risqué, il est toujours préférable d'attendre et de demander de l'aide plutôt que de risquer de se blesser ou d'endommager le corps ou la propriété.
+
+</details>
