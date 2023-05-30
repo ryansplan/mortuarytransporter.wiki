@@ -133,3 +133,22 @@ Déplacer un corps en haut ou en bas des escaliers peut en effet être une tâch
 * Demandez de l'Aide Si Possible : Même s'il s'agit d'un passant ou d'un voisin, n'hésitez pas à demander de l'aide si c'est possible et approprié.
 
 </details>
+
+<details>
+<summary> <b> Manipulation de Différentes Tailles et Types de Corps : (cliquez pour déplier/réduire) </b> </summary> <br>
+Corps Grands et Fragiles :
+* Déplacer seul un corps très grand et fragile est en effet un défi significatif. Voici quelques idées créatives pour de telles situations :
+
+>>Aides Mécaniques : Un équipement spécialisé tel qu'un système de levage motorisé pourrait être utilisé pour manipuler en toute sécurité des charges plus lourdes. Cela nécessiterait un effort physique minimal de la part du transporteur et minimiserait le risque de blessure à la fois pour le transporteur et de dommages potentiels pour le corps.
+
+>>Système de Rouleaux Gonflables : Des rouleaux gonflables, similaires à une série de ballons allongés, pourraient être placés sous le corps. Une fois gonflés, ces rouleaux soulèveraient le corps de la surface, lui permettant d'être déplacé avec un minimum de friction.
+
+>>Brancard Hydraulique : Un brancard hydraulique pourrait aider une seule personne à soulever un corps lourd en toute sécurité. Une fois le corps sur le brancard, le système hydraulique pourrait être activé pour élever facilement le brancard à la hauteur souhaitée.
+
+>>Sac pour le Corps Modulaire : Un sac pour le corps conçu avec des sections modulaires intégrées qui peuvent être gonflées ou dégonflées selon les besoins. Lors du déplacement d'un corps grand et fragile, les sections pourraient être partiellement gonflées pour fournir un coussin de soutien qui répartit uniformément le poids du corps, réduisant les points de pression et le risque de dommages lors du mouvement. Une fois le corps en position sur un brancard ou dans le véhicule de transport, les sections pourraient être complètement gonflées pour fixer le corps en place.
+
+>>Brancard Autopropulsé : Ce dispositif pourrait être alimenté par un moteur électrique silencieux et contrôlé avec une simple télécommande ou une application sur le téléphone du transporteur. Cela permettrait au transporteur de se concentrer sur la guidage du corps en toute sécurité, sans la contrainte de pousser ou de tirer un poids lourd.
+
+Il est crucial que la dignité et le respect pour le défunt soient respectés dans tous les aspects de ces opérations, donc tout équipement ou méthode utilisé doit répondre aux normes éthiques et professionnelles. Il est également important de noter que bien que ces idées pourraient aider à résoudre le problème, chacune d'entre elles nécessiterait un développement, des tests et éventuellement une approbation réglementaire supplémentaires avant de pouvoir être mise en pratique.
+
+</details>
