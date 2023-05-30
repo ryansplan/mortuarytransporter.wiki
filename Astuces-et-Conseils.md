@@ -81,3 +81,21 @@ N'oubliez pas, chaque cas peut être unique et peut nécessiter une approche dif
 Note : Il est important de consulter des professionnels de l'industrie et de suivre les réglementations et directives locales lors de la manipulation des restes humains. Chaque situation est unique et nécessite une considération soigneuse et du respect pour le défunt.
 
 </details>
+
+<details>
+<summary> <b> Éviter les Plis de la Peau : (cliquez pour déplier/réduire) </b> </summary> <br>
+Les plis de la peau chez les défunts peuvent être le résultat du poids du corps appuyant contre une surface ferme pendant une période prolongée. C'est souvent inévitable, surtout si un corps est resté dans une position pendant un certain temps. Cependant, il existe quelques moyens par lesquels les transporteurs mortuaires peuvent prévenir de nouveaux plis de la peau pendant le processus de transport :
+
+* Positionnement soigné : Évitez de mettre la pression sur les zones qui montrent déjà des signes de plis de la peau. Cela peut impliquer l'utilisation stratégique de coussinets ou le positionnement du corps de manière à éviter une pression supplémentaire sur ces zones.
+
+* Utilisation de Coussinets : Des matériaux de rembourrage doux peuvent être utilisés pour aider à répartir le poids du corps de manière plus uniforme, minimisant ainsi les chances de créer de nouveaux plis. Le rembourrage pourrait prendre la forme de coussins spécialisés, de couvertures douces ou de coussinets en mousse.
+
+* Manipulation Respectueuse : Comme toujours, une manipulation soigneuse et respectueuse du corps peut aider à minimiser tout dommage supplémentaire. Cela signifie déplacer le corps lentement et doucement, et s'assurer que toutes les actions sont réalisées avec soin.
+
+* Soutien Corporel Adéquat : L'utilisation d'équipements comme des planches pour le corps ou des brancards conçus pour soutenir et répartir le poids du corps peut également aider à prévenir de nouveaux plis de la peau.
+
+* Repositionnement Pendant les Longs Transports : Si le transport implique un long voyage, envisagez de repositionner le corps à intervalles pour éviter la pression sur une zone pendant une période prolongée.
+
+Rappelez-vous, chaque situation sera unique, et la chose la plus importante est de traiter le défunt avec le plus grand respect et soin. Cela signifie être patient, doux et prévenant dans toutes les actions liées à la manipulation et au transport du corps.
+
+</details>
