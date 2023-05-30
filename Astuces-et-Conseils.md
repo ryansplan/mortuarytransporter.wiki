@@ -136,7 +136,9 @@ Déplacer un corps en haut ou en bas des escaliers peut en effet être une tâch
 
 <details>
 <summary> <b> Manipulation de Différentes Tailles et Types de Corps : (cliquez pour déplier/réduire) </b> </summary> <br>
+
 Corps Grands et Fragiles :
+
 * Déplacer seul un corps très grand et fragile est en effet un défi significatif. Voici quelques idées créatives pour de telles situations :
 
 >>Aides Mécaniques : Un équipement spécialisé tel qu'un système de levage motorisé pourrait être utilisé pour manipuler en toute sécurité des charges plus lourdes. Cela nécessiterait un effort physique minimal de la part du transporteur et minimiserait le risque de blessure à la fois pour le transporteur et de dommages potentiels pour le corps.
