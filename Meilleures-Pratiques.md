@@ -1,4 +1,4 @@
-# Astuces et Conseils pour les Transporteurs Mortuaires
+# Meilleures Pratiques pour les Transporteurs de Mortuaires
 
 Un guide de ressources dédié pour les transporteurs mortuaires.
 
