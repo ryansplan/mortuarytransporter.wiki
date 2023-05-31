@@ -341,14 +341,14 @@ OSHA has specific requirements regarding the records that employers must maintai
 
 These records must be kept confidential and are not to be disclosed or reported without the employee's express written consent to any person within or outside the workplace, except as required by law.
 
-1. Training Records: Training records need to be maintained for at least three years from the date of training. These records should include the following information:
+2. Training Records: Training records need to be maintained for at least three years from the date of training. These records should include the following information:
 
 * The dates of the training sessions
 * An outline or a summary of the material presented
 * The names and job titles of all persons attending the training sessions
 * The names and qualifications of the persons conducting the training
 
-1. Sharps Injury Log: In addition to the above, if you are required to maintain a log of injuries from contaminated sharps (like needles), this log should contain, at a minimum:
+3. Sharps Injury Log: In addition to the above, if you are required to maintain a log of injuries from contaminated sharps (like needles), this log should contain, at a minimum:
 
 * The type and brand of the device involved in the incident
 * The department or work area where the exposure incident occurred
