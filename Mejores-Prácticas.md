@@ -303,7 +303,5 @@ Aquí están los componentes clave de las regulaciones de OSHA sobre patógenos 
 
 La Norma de Patógenos Transmitidos por la Sangre está diseñada para proteger a los trabajadores del riesgo de exposición a patógenos transmitidos por la sangre, como el Virus de la Inmunodeficiencia Humana (VIH) y el Virus de la Hepatitis B (HBV).
 
-También es importante tener en cuenta que en 2021, el corte de conocimiento de OSHA es en septiembre, y las actualizaciones o cambios posteriores a las regulaciones pueden no estar incluidos en esta respuesta. Siempre consulte las regulaciones más recientes en el sitio web oficial de OSHA.
-
 </details>
 
