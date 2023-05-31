@@ -305,3 +305,36 @@ La Norma de Patógenos Transmitidos por la Sangre está diseñada para proteger 
 
 </details>
 
+<details>
+<summary> <b> Normativa de Registro de Patógenos Transmitidos por Sangre de OSHA: (haz clic para expandir/colapsar) </b> </summary> <br>
+
+OSHA tiene requisitos específicos con respecto a los registros que los empleadores deben mantener bajo la normativa de Patógenos Transmitidos por Sangre. Esto es lo que se requiere:
+
+1. Registros Médicos: Estos registros deben incluir la siguiente información sobre cada empleado con exposición ocupacional:
+
+* El nombre del empleado y el número de Seguro Social
+* Una copia del estado de vacunación contra la hepatitis B del empleado, incluyendo las fechas de todas las vacunas de hepatitis B y cualquier registro médico relativo a la capacidad del empleado para recibir la vacuna
+* Una copia de todos los resultados de exámenes, pruebas médicas y procedimientos de seguimiento relacionados con la evaluación posterior a la exposición
+* Una copia de cualquier opinión escrita del profesional de la salud sobre el empleado
+* Una copia de cualquier información proporcionada al profesional de la salud en casos de evaluación posterior a la exposición
+
+Estos registros deben mantenerse confidenciales y no se deben divulgar ni informar sin el consentimiento expreso por escrito del empleado a ninguna persona dentro o fuera del lugar de trabajo, excepto según lo requerido por la ley.
+
+2. Registros de Capacitación: Los registros de capacitación deben mantenerse durante al menos tres años a partir de la fecha de la capacitación. Estos registros deben incluir la siguiente información:
+
+* Las fechas de las sesiones de capacitación
+* Un esquema o resumen del material presentado
+* Los nombres y cargos de todas las personas que asisten a las sesiones de capacitación
+* Los nombres y calificaciones de las personas que realizan la capacitación
+
+3. Registro de Lesiones por Objetos Punzantes: Además de lo anterior, si se requiere que mantenga un registro de lesiones por objetos punzantes contaminados (como agujas), este registro debería contener, como mínimo:
+
+* El tipo y marca del dispositivo involucrado en el incidente
+* El departamento o área de trabajo donde ocurrió el incidente de exposición
+* Una explicación de cómo ocurrió el incidente
+
+Este registro de lesiones por objetos punzantes es un requisito para todos los empleadores que tienen posibilidad de incidentes de exposición, excepto para aquellos empleadores clasificados como exentos bajo la norma de mantenimiento de registros (29 CFR 1904).
+
+Recuerde que todos estos registros deben ser conservados por el empleador durante al menos la duración del empleo más 30 años. Para obtener orientación específica sobre cómo mantener estos registros y cumplir con las normas de OSHA, es mejor consultar directamente con OSHA o un profesional legal con experiencia en regulaciones de salud y seguridad ocupacional.
+
+</details>
