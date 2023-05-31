@@ -359,3 +359,23 @@ This sharps injury log is a requirement for all employers who have a chance of e
 Remember that all these records have to be kept by the employer for at least the duration of employment plus 30 years. For specific guidance on how to maintain these records and comply with OSHA standards, it's best to consult directly with OSHA or a legal professional with experience in occupational health and safety regulations.
 
 </details>
+
+<details>
+
+<summary> <b> OSHA and Funeral Homes: (click to expand/collapse) </b> </summary> <br>
+
+Here are a few key OSHA standards that are likely relevant to funeral homes:
+
+* Bloodborne Pathogens Standard (29 CFR 1910.1030): Funeral home employees often come into contact with blood and other potentially infectious materials (OPIM), so the precautions required by the Bloodborne Pathogens Standard are highly relevant. These include having a written exposure control plan, using universal precautions, providing personal protective equipment (PPE), offering Hepatitis B vaccinations, and following post-exposure follow-up procedures.
+
+* Formaldehyde Standard (29 CFR 1910.1048): Formaldehyde is often used as a disinfectant and preservative in mortuaries. Exposure to formaldehyde can cause serious health problems, so OSHA requires employers to protect workers. This may include air monitoring, medical surveillance, and providing PPE.
+
+* Hazard Communication Standard (29 CFR 1910.1200): This standard requires employers to inform and train employees about the hazardous chemicals in their work environment.
+
+* Personal Protective Equipment (PPE) (29 CFR 1910.132): This standard requires employers to provide employees with appropriate PPE to protect them from workplace hazards. In a funeral home, this might include gloves, gowns, and eye and face protection.
+
+* General Duty Clause (Section 5(a)(1) of the OSH Act): This clause requires employers to keep their workplaces free of serious recognized hazards and is applicable to many workplace situations.
+
+* Recordkeeping (29 CFR 1904): OSHA requires certain employers to keep records of serious work-related injuries and illnesses.
+
+</details>
