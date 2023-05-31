@@ -268,7 +268,28 @@ Here are some key hygienic and safety practices for mortuary transporters:
 
 Every situation is unique, and the appropriate safety measures may vary depending on the specific circumstances of the deceased, such as cause of death or level of decomposition. Always follow local laws and guidelines, as well as professional ethical standards.
 
-
 </details>
 
+<details>
 
+<summary> <b> Bloodborne Pathogens and the Mortuary Transporter: (click to expand/collapse) </b> </summary> <br>
+
+Bloodborne pathogens are infectious microorganisms present in human blood that can cause disease in humans. These pathogens include, but are not limited to, hepatitis B (HBV), hepatitis C (HCV), and human immunodeficiency virus (HIV), which is the virus that causes AIDS.
+
+These pathogens are a serious concern for individuals who work in professions that bring them into contact with human blood or other potentially infectious materials (OPIM), such as certain body fluids.
+
+Mortuary transporters, like other professionals in the healthcare and mortuary industries, may be at risk of exposure to bloodborne pathogens during their work. This could occur when they handle bodies, particularly if the body has wounds or if the transporter comes into contact with body fluids during the course of their work.
+
+* Because of this risk, it's important for mortuary transporters to take precautions to reduce their risk of exposure. This can include:
+* Using personal protective equipment (PPE), such as gloves and face shields
+* Practicing good hand hygiene by washing hands regularly with soap and water, particularly before and after handling a body
+* Ensuring all cuts, abrasions, and other wounds are properly covered before handling a body
+* Regularly cleaning and disinfecting all equipment used in body transport
+* Carefully handling sharps (like needles or scalpel blades) if the job involves their use
+* Proper disposal of any materials that may have been contaminated with blood or other body fluids
+* Regular vaccination against diseases like hepatitis B
+* Regular training on how to handle bodies safely and how to protect oneself from exposure to bloodborne pathogens.
+
+In addition, it's important to follow universal precautions, which is an approach to infection control where all human blood and certain human body fluids are treated as if they were known to be infectious for HIV, HBV, HCV, and other bloodborne pathogens.
+
+</details>
