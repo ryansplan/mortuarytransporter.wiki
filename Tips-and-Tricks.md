@@ -324,3 +324,38 @@ Here are the key components of the OSHA Bloodborne Pathogens regulations:
 The Bloodborne Pathogens Standard is designed to protect workers from the risk of exposure to bloodborne pathogens, such as the Human Immunodeficiency Virus (HIV) and Hepatitis B Virus (HBV).
 
 </details>
+
+<details>
+
+<summary> <b> OSHA Bloodborne Pathogen Recordkeeping Standard: (click to expand/collapse) </b> </summary> <br>
+
+OSHA has specific requirements regarding the records that employers must maintain under the Bloodborne Pathogens standard. Here's what is required:
+
+1. Medical Records: These records must include the following information about each employee with occupational exposure:
+
+* The employee's name and Social Security number
+* A copy of the employee's hepatitis B vaccination status, including the dates of all hepatitis B vaccinations and any medical records relative to the employee's ability to receive the vaccination
+* A copy of all results of examinations, medical testing, and follow-up procedures related to post-exposure evaluation
+* A copy of any healthcare professional's written opinion about the employee
+* A copy of any information provided to the healthcare professional in cases of post-exposure evaluation
+
+These records must be kept confidential and are not to be disclosed or reported without the employee's express written consent to any person within or outside the workplace, except as required by law.
+
+1. Training Records: Training records need to be maintained for at least three years from the date of training. These records should include the following information:
+
+* The dates of the training sessions
+* An outline or a summary of the material presented
+* The names and job titles of all persons attending the training sessions
+* The names and qualifications of the persons conducting the training
+
+1. Sharps Injury Log: In addition to the above, if you are required to maintain a log of injuries from contaminated sharps (like needles), this log should contain, at a minimum:
+
+* The type and brand of the device involved in the incident
+* The department or work area where the exposure incident occurred
+* An explanation of how the incident occurred
+
+This sharps injury log is a requirement for all employers who have a chance of exposure incidents, except for those employers classified as exempt under the recordkeeping standard (29 CFR 1904).
+
+Remember that all these records have to be kept by the employer for at least the duration of employment plus 30 years. For specific guidance on how to maintain these records and comply with OSHA standards, it's best to consult directly with OSHA or a legal professional with experience in occupational health and safety regulations.
+
+</details>
