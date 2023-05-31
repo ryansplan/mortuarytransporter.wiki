@@ -216,3 +216,31 @@ Séparer un corps sévèrement décomposé qui a fusionné avec le sol en raison
 * Maintenez le Respect : Comme toujours, la tâche doit être accomplie avec le plus grand respect et la plus grande dignité pour le défunt.
 
 </details>
+
+<details>
+<summary> <b> Pratiques d'Hygiène et de Sécurité : (cliquez pour déplier/réduire) </b> </summary> <br>
+Voici quelques pratiques clés d'hygiène et de sécurité pour les transporteurs funéraires :
+
+* Utilisation d'Équipement de Protection Individuelle (EPI) : Les transporteurs doivent toujours porter un EPI approprié, incluant des gants, des écrans faciaux ou des lunettes, des masques, et éventuellement des blouses ou des combinaisons de protection. Cela aide à prévenir le contact avec tous les fluides corporels et protège contre les infections potentielles.
+
+* Porter des Chaussures de Travail de Qualité : Investir dans une excellente paire de chaussures de travail peut vous aider à maintenir l'équilibre, soutenir votre dos et prévenir les glissades. Note : Alors qu'une ceinture dorsale peut fournir un soutien supplémentaire pour votre bas du dos pendant le soulèvement de charges lourdes, elles ne sont pas un substitut aux techniques de levage appropriées ou au port de chaussures de travail de qualité qui protègent votre dos. Les protecteurs dorsaux sont généralement conçus pour une utilisation à court terme et temporaire. Ils ne sont généralement pas censés être portés tout le temps. Une utilisation prolongée pourrait potentiellement affaiblir les muscles du dos, car ils deviennent dépendants du soutien de la ceinture. Investissez dans une excellente paire de chaussures de travail de qualité qui protégera votre dos.
+
+* Hygiène des Mains Appropriée : Cela implique de se laver les mains soigneusement avec du savon et de l'eau avant et après avoir manipulé un corps, même lorsque des gants ont été portés. Des désinfectants pour les mains contenant au moins 60% d'alcool peuvent être utilisés si le savon et l'eau ne sont pas facilement disponibles.
+
+* Désinfection de l'Équipement et du Véhicule : Un nettoyage et une désinfection réguliers de tout l'équipement utilisé, y compris le véhicule de transport, sont cruciaux. Cela inclut les brancards, les sacs pour corps, et d'autres outils. Utilisez des désinfectants approuvés par l'EPA et suivez les instructions sur l'étiquette.
+
+* Manipulation Sécurisée des Objets Tranchants : Si le travail implique la manipulation d'objets tranchants (aiguilles, lames de scalpel, etc.), ils doivent être manipulés avec précaution pour éviter les ponctions ou coupures accidentelles.
+
+* Manipulation Appropriée des Corps : Les corps doivent être manipulés avec le plus grand soin et respect. Lorsque cela est possible, évitez de déplacer le corps plus que nécessaire pour éviter de perturber le corps et la propagation potentielle de l'infection.
+
+* Vaccinations : Assurez-vous que vous êtes à jour avec toutes les vaccinations nécessaires, comme l'hépatite B, le tétanos, la grippe, et tout autre recommandé pour les professionnels de la santé.
+
+* Ventilation : Si possible, assurez une bonne ventilation dans la zone où le corps est manipulé.
+
+* Prenez soin de la Santé Mentale : Ce rôle peut être émotionnellement difficile. Assurer de bonnes pratiques de santé mentale, y compris des débriefings, des conseils si nécessaire, et un repos et un soin de soi appropriés est important.
+
+* Formation : Une formation régulière et une mise à jour sur les meilleures pratiques relatives à la sécurité et à l'hygiène dans la manipulation et le transport des corps est essentielle.
+
+Chaque situation est unique, et les mesures de sécurité appropriées peuvent varier en fonction des circonstances spécifiques du défunt, comme la cause du décès ou le niveau de décomposition. Suivez toujours les lois et les directives locales, ainsi que les normes éthiques professionnelles.
+
+</details>
