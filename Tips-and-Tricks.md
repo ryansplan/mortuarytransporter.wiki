@@ -294,3 +294,35 @@ Because of this risk, it's important for mortuary transporters to take precautio
 In addition, it's important to follow universal precautions, which is an approach to infection control where all human blood and certain human body fluids are treated as if they were known to be infectious for HIV, HBV, HCV, and other bloodborne pathogens.
 
 </details>
+
+<details>
+
+<summary> <b> OSHA Bloodborne Pathogen Regulations: (click to expand/collapse) </b> </summary> <br>
+
+The Occupational Safety and Health Administration (OSHA) is a U.S. agency responsible for the enforcement of safety and health legislation. One of the standards that OSHA enforces is the Bloodborne Pathogens standard (29 CFR 1910.1030), which is aimed at protecting workers against the health hazards caused by bloodborne pathogens.
+
+Here are the key components of the OSHA Bloodborne Pathogens regulations:
+
+* Exposure Control Plan: Each employer who has workers with occupational exposure to blood or other potentially infectious materials (OPIM) must establish a written Exposure Control Plan designed to eliminate or minimize employee exposure.
+
+* Universal Precautions: This is an infection control method which treats all human blood and certain human body fluids as if they were infectious for HIV, HBV, and other bloodborne pathogens.
+
+* Engineering and Work Practice Controls: These are the primary means of eliminating or minimizing employee exposure and include the use of safer medical devices, such as needleless systems and sharps with engineered sharps injury protection.
+
+* Personal Protective Equipment (PPE): When occupational exposure remains after institution of engineering and work practice controls, the employer must provide, at no cost to the employee, appropriate personal protective equipment such as gloves, gowns, laboratory coats, face shields or masks, and eye protection.
+
+* Housekeeping: The employer must ensure that the worksite is maintained in a clean and sanitary condition.
+
+* Hepatitis B Vaccination: The employer must offer the hepatitis B vaccine to all workers with occupational exposure.
+
+* Post-Exposure Evaluation and Follow-Up: Following a report of an exposure incident, the employer must make immediate confidential medical evaluation and follow-up available to the exposed employee.
+
+* Communication of Hazards to Employees and Training: Employers must ensure that their workers receive regular training that covers all elements of the standard including, but not limited to, information on bloodborne pathogens and diseases, methods used to control occupational exposure, hepatitis B vaccine, and a comprehensive explanation of the Exposure Control Plan.
+
+* Recordkeeping: Medical records related to the occupational exposure of employees to bloodborne pathogens must be kept by the employer for the duration of employment plus 30 years.
+
+The Bloodborne Pathogens Standard is designed to protect workers from the risk of exposure to bloodborne pathogens, such as the Human Immunodeficiency Virus (HIV) and Hepatitis B Virus (HBV).
+
+It's also important to note that in 2021, OSHA's knowledge cutoff is in September, and subsequent updates or changes to regulations may not be included in this response. Always check the most recent regulations on the official OSHA website.
+
+</details>
