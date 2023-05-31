@@ -244,3 +244,34 @@ Voici quelques pratiques clés d'hygiène et de sécurité pour les transporteur
 Chaque situation est unique, et les mesures de sécurité appropriées peuvent varier en fonction des circonstances spécifiques du défunt, comme la cause du décès ou le niveau de décomposition. Suivez toujours les lois et les directives locales, ainsi que les normes éthiques professionnelles.
 
 </details>
+
+<details>
+<summary> <b> Agents pathogènes transmissibles par le sang et le transporteur funéraire : (cliquez pour dérouler/replier) </b> </summary> <br>
+
+Les agents pathogènes transmissibles par le sang sont des micro-organismes infectieux présents dans le sang humain qui peuvent causer des maladies chez l'homme. Ces agents pathogènes incluent, mais ne se limitent pas à, l'hépatite B (HBV), l'hépatite C (HCV), et le virus de l'immunodéficience humaine (VIH), qui est le virus qui cause le SIDA.
+
+Ces agents pathogènes sont une préoccupation sérieuse pour les individus qui travaillent dans des professions qui les mettent en contact avec le sang humain ou d'autres matériaux potentiellement infectieux (MPI), tels que certains fluides corporels.
+
+Les transporteurs funéraires, comme d'autres professionnels dans les industries de la santé et funéraire, peuvent être à risque d'exposition à des agents pathogènes transmissibles par le sang pendant leur travail. Cela pourrait se produire lorsqu'ils manipulent des corps, en particulier si le corps a des plaies ou si le transporteur entre en contact avec des fluides corporels au cours de leur travail.
+
+En raison de ce risque, il est important que les transporteurs funéraires prennent des précautions pour réduire leur risque d'exposition. Cela peut inclure :
+
+* Utiliser des équipements de protection personnelle (EPI), tels que des gants et des écrans faciaux
+
+* Pratiquer une bonne hygiène des mains en se lavant régulièrement les mains avec de l'eau et du savon, en particulier avant et après avoir manipulé un corps
+
+* Veiller à ce que toutes les coupures, abrasions et autres plaies soient correctement couvertes avant de manipuler un corps
+
+* Nettoyer et désinfecter régulièrement tout l'équipement utilisé dans le transport des corps
+
+* Manipuler avec soin les objets tranchants (comme les aiguilles ou les lames de scalpel) si le travail implique leur utilisation
+
+* Élimination correcte de tout matériel qui pourrait avoir été contaminé par du sang ou d'autres fluides corporels
+
+* Vaccination régulière contre des maladies comme l'hépatite B
+
+Formation régulière sur comment manipuler les corps en toute sécurité et comment se protéger de l'exposition aux agents pathogènes transmissibles par le sang.
+
+De plus, il est important de suivre les précautions universelles, qui sont une approche du contrôle des infections où tout le sang humain et certains fluides corporels humains sont traités comme s'ils étaient connus pour être infectieux pour le VIH, le VHB, le VHC et d'autres agents pathogènes transmissibles par le sang.
+
+</details>
