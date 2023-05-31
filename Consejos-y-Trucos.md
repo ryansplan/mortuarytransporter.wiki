@@ -244,3 +244,33 @@ Cada situación es única, y las medidas de seguridad apropiadas pueden variar d
 
 </details>
 
+<details>
+<summary> <b> Patógenos transmitidos por la sangre y el transportador de cadáveres: (haga clic para expandir/colapsar) </b> </summary> <br>
+Los patógenos transmitidos por la sangre son microorganismos infecciosos presentes en la sangre humana que pueden causar enfermedades en los humanos. Estos patógenos incluyen, pero no se limitan a, hepatitis B (HBV), hepatitis C (HCV) y el virus de la inmunodeficiencia humana (VIH), que es el virus que causa el SIDA.
+
+Estos patógenos son una preocupación seria para las personas que trabajan en profesiones que los ponen en contacto con la sangre humana u otros materiales potencialmente infecciosos (OPIM), como ciertos fluidos corporales.
+
+Los transportadores de cadáveres, al igual que otros profesionales en las industrias de la salud y la funeraria, pueden estar en riesgo de exposición a patógenos transmitidos por la sangre durante su trabajo. Esto podría ocurrir cuando manejan cuerpos, particularmente si el cuerpo tiene heridas o si el transportador entra en contacto con fluidos corporales durante el curso de su trabajo.
+
+Debido a este riesgo, es importante que los transportadores de cadáveres tomen precauciones para reducir su riesgo de exposición. Esto puede incluir:
+
+* Uso de equipo de protección personal (EPP), como guantes y protectores faciales
+
+* Practicar una buena higiene de las manos lavándose regularmente con agua y jabón, particularmente antes y después de manipular un cuerpo
+
+* Asegurarse de que todos los cortes, abrasiones y otras heridas estén adecuadamente cubiertas antes de manejar un cuerpo
+
+* Limpieza y desinfección regular de todo el equipo utilizado en el transporte de cuerpos
+
+* Manejo cuidadoso de objetos punzantes (como agujas o cuchillas de bisturí) si el trabajo implica su uso
+
+* Eliminación adecuada de cualquier material que pueda haber sido contaminado con sangre u otros fluidos corporales
+
+* Vacunación regular contra enfermedades como la hepatitis B
+
+Capacitación regular sobre cómo manejar los cuerpos de manera segura y cómo protegerse de la exposición a patógenos transmitidos por la sangre.
+
+Además, es importante seguir las precauciones universales, que es un enfoque de control de infecciones donde toda la sangre humana y ciertos fluidos corporales humanos se tratan como si se supiera que son infecciosos para el VIH, HBV, HCV y otros patógenos transmitidos por la sangre.
+
+</details>
+
