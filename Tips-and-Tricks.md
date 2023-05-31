@@ -323,6 +323,4 @@ Here are the key components of the OSHA Bloodborne Pathogens regulations:
 
 The Bloodborne Pathogens Standard is designed to protect workers from the risk of exposure to bloodborne pathogens, such as the Human Immunodeficiency Virus (HIV) and Hepatitis B Virus (HBV).
 
-It's also important to note that in 2021, OSHA's knowledge cutoff is in September, and subsequent updates or changes to regulations may not be included in this response. Always check the most recent regulations on the official OSHA website.
-
 </details>
