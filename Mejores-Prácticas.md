@@ -338,3 +338,22 @@ Este registro de lesiones por objetos punzantes es un requisito para todos los e
 Recuerde que todos estos registros deben ser conservados por el empleador durante al menos la duración del empleo más 30 años. Para obtener orientación específica sobre cómo mantener estos registros y cumplir con las normas de OSHA, es mejor consultar directamente con OSHA o un profesional legal con experiencia en regulaciones de salud y seguridad ocupacional.
 
 </details>
+
+<details>
+<summary> <b> OSHA y Funerarias: (haga clic para expandir/contraer) </b> </summary> <br>
+
+Aquí hay algunas normas clave de OSHA que probablemente sean relevantes para las funerarias:
+
+* Norma de Patógenos Transmitidos por la Sangre (29 CFR 1910.1030): Los empleados de las funerarias a menudo entran en contacto con sangre y otros materiales potencialmente infecciosos (OPIM), por lo que las precauciones requeridas por la Norma de Patógenos Transmitidos por la Sangre son altamente relevantes. Estas incluyen tener un plan de control de exposición escrito, utilizar precauciones universales, proporcionar equipo de protección personal (EPP), ofrecer vacunas contra la Hepatitis B, y seguir los procedimientos de seguimiento después de la exposición.
+
+* Norma de Formaldehído (29 CFR 1910.1048): El formaldehído se usa a menudo como desinfectante y conservante en las morgues. La exposición al formaldehído puede causar graves problemas de salud, por lo que OSHA requiere que los empleadores protejan a los trabajadores. Esto puede incluir monitoreo del aire, vigilancia médica y proporcionar EPP.
+
+* Norma de Comunicación de Peligros (29 CFR 1910.1200): Esta norma requiere que los empleadores informen y capaciten a los empleados sobre los productos químicos peligrosos en su entorno de trabajo.
+
+* Equipo de Protección Personal (EPP) (29 CFR 1910.132): Esta norma requiere que los empleadores proporcionen a los empleados el EPP adecuado para protegerlos de los peligros en el lugar de trabajo. En una funeraria, esto podría incluir guantes, batas, y protección para los ojos y la cara.
+
+* Cláusula de Deber General (Sección 5(a)(1) del Acta de OSH): Esta cláusula requiere que los empleadores mantengan sus lugares de trabajo libres de peligros reconocidos graves y es aplicable a muchas situaciones de trabajo.
+
+* Registro de Datos (29 CFR 1904): OSHA requiere que ciertos empleadores mantengan registros de lesiones y enfermedades graves relacionadas con el trabajo.
+
+</details>
