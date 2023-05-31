@@ -1,4 +1,4 @@
-# Tips and Tricks for Mortuary Transporters
+# Best Practices for Mortuary Transporters
 
 A dedicated resource guide for mortuary transporters. 
 
