@@ -276,3 +276,34 @@ Además, es importante seguir las precauciones universales, que es un enfoque de
 
 </details>
 
+<details>
+<summary> <b> Regulaciones de OSHA sobre Patógenos Transmitidos por la Sangre: (haga clic para expandir/colapsar) </b> </summary> <br>
+
+La Administración de Seguridad y Salud Ocupacional (OSHA) es una agencia de los EE. UU. responsable de hacer cumplir la legislación de seguridad y salud. Una de las normas que aplica OSHA es la norma sobre patógenos transmitidos por la sangre (29 CFR 1910.1030), que tiene como objetivo proteger a los trabajadores contra los riesgos para la salud causados por los patógenos transmitidos por la sangre.
+
+Aquí están los componentes clave de las regulaciones de OSHA sobre patógenos transmitidos por la sangre:
+
+* Plan de Control de Exposición: Cada empleador que tenga trabajadores con exposición ocupacional a la sangre u otros materiales potencialmente infecciosos (OPIM) debe establecer un Plan de Control de Exposición por escrito diseñado para eliminar o minimizar la exposición del empleado.
+
+* Precauciones Universales: Este es un método de control de infecciones que trata toda la sangre humana y ciertos fluidos corporales humanos como si fueran infecciosos para el VIH, HBV y otros patógenos transmitidos por la sangre.
+
+* Controles de Ingeniería y Prácticas de Trabajo: Estos son los medios principales para eliminar o minimizar la exposición del empleado e incluyen el uso de dispositivos médicos más seguros, como sistemas sin aguja y objetos punzocortantes con protección de ingeniería contra lesiones por objetos punzocortantes.
+
+* Equipo de Protección Personal (EPP): Cuando la exposición ocupacional persiste después de la institución de controles de ingeniería y prácticas de trabajo, el empleador debe proporcionar, sin costo para el empleado, equipo de protección personal apropiado como guantes, batas, batas de laboratorio, protectores faciales o máscaras, y protección para los ojos.
+
+* Limpieza: El empleador debe asegurarse de que el lugar de trabajo se mantenga en condiciones limpias y sanitarias.
+
+* Vacuna contra la Hepatitis B: El empleador debe ofrecer la vacuna contra la hepatitis B a todos los trabajadores con exposición ocupacional.
+
+* Evaluación y Seguimiento Post-Exposición: Tras un informe de un incidente de exposición, el empleador debe poner a disposición del empleado expuesto una evaluación médica confidencial inmediata y seguimiento.
+
+* Comunicación de Peligros a los Empleados y Capacitación: Los empleadores deben asegurarse de que sus trabajadores reciban capacitación regular que cubra todos los elementos de la norma, incluyendo, pero no limitado a, información sobre patógenos y enfermedades transmitidas por la sangre, métodos utilizados para controlar la exposición ocupacional, vacuna contra la hepatitis B, y una explicación completa del Plan de Control de Exposición.
+
+* Mantenimiento de Registros: Los registros médicos relacionados con la exposición ocupacional de los empleados a patógenos transmitidos por la sangre deben ser conservados por el empleador durante la duración del empleo más 30 años.
+
+La Norma de Patógenos Transmitidos por la Sangre está diseñada para proteger a los trabajadores del riesgo de exposición a patógenos transmitidos por la sangre, como el Virus de la Inmunodeficiencia Humana (VIH) y el Virus de la Hepatitis B (HBV).
+
+También es importante tener en cuenta que en 2021, el corte de conocimiento de OSHA es en septiembre, y las actualizaciones o cambios posteriores a las regulaciones pueden no estar incluidos en esta respuesta. Siempre consulte las regulaciones más recientes en el sitio web oficial de OSHA.
+
+</details>
+
