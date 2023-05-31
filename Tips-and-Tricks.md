@@ -280,7 +280,8 @@ These pathogens are a serious concern for individuals who work in professions th
 
 Mortuary transporters, like other professionals in the healthcare and mortuary industries, may be at risk of exposure to bloodborne pathogens during their work. This could occur when they handle bodies, particularly if the body has wounds or if the transporter comes into contact with body fluids during the course of their work.
 
-* Because of this risk, it's important for mortuary transporters to take precautions to reduce their risk of exposure. This can include:
+Because of this risk, it's important for mortuary transporters to take precautions to reduce their risk of exposure. This can include:
+
 * Using personal protective equipment (PPE), such as gloves and face shields
 * Practicing good hand hygiene by washing hands regularly with soap and water, particularly before and after handling a body
 * Ensuring all cuts, abrasions, and other wounds are properly covered before handling a body
