@@ -4,7 +4,7 @@ A dedicated resource guide for mortuary transporters.
 
 * Una guía de recursos dedicada para transportadores de funeraria: [Mejores Prácticas para Transportistas de Mortuori](https://github.com/ryansplan/mortuarytransporter/wiki/Mejores-Pr%C3%A1cticas)
 
-* 为殡仪馆运输工提供的专用资源指南: [殡仪馆运输人员的最佳实践](https://github.com/ryansplan/mortuarytransporter/wiki/%E6%8A%80%E5%B7%A7%E5%92%8C%E7%AA%8D%E9%97%A8)
+* 为殡仪馆运输工提供的专用资源指南: [殡仪馆运输人员的最佳实践](https://github.com/ryansplan/mortuarytransporter/wiki/%E6%9C%80%E4%BD%B3%E5%AE%9E%E8%B7%B5)
 
 *  Un guide de ressources dédié pour les transporteurs funéraires : [Meilleures Pratiques pour les Transporteurs de Mortuaires](https://github.com/ryansplan/mortuarytransporter/wiki/Meilleures-Pratiques)
 
