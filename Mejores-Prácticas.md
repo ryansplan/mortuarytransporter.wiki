@@ -464,3 +464,18 @@ Los requisitos para obtener una licencia o permiso de transporte mortuorio puede
 Cada estado o municipio tendrá sus propios requisitos específicos. Si estás interesado en obtener una licencia de transporte mortuorio, debes contactar a la autoridad reguladora apropiada en tu estado o área local para conocer los requisitos específicos.
 
 </details>
+
+<details>
+<summary> <b> Atuendo del Transportador Mortuorio: (haga clic para expandir/contraer) </b> </summary> <br>
+
+Aquí hay algunas consideraciones:
+
+* Apariencia Profesional: Como transportador mortuorio, a menudo interactuas con familias en duelo, por lo que generalmente es necesario tener una apariencia profesional. Esto podría significar llevar un uniforme u otro atuendo profesional, como un traje u otra ropa formal. También es importante mantener la higiene personal y la limpieza.
+
+* Ropa Protectora: Dado que estás manejando individuos fallecidos, también es importante tener ropa protectora. Esto puede incluir guantes, mascarillas o protectores faciales, batas o monos, y potencialmente cubiertas para zapatos. Esta ropa protectora puede ayudarte a protegerte de posibles biohazardos.
+
+* Calzado Cómodo, Práctico, Soporte, Ortopédico y/o Botas de Trabajo: Dado que el trabajo puede implicar levantar objetos pesados y largos períodos de estar de pie o caminar, es clave tener un calzado cómodo y práctico. Calzado y botas de trabajo para proteger y estabilizar tu espalda. El calzado también debe ser cerrado por razones de seguridad. Invierte en un buen par de botas de trabajo formales y ortopédicas.
+
+* Identificación: Algunas formas de identificación, como una insignia, podrían ser necesarias, especialmente cuando se trabaja en hospitales u otras instalaciones similares.
+
+</details>
