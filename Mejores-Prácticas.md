@@ -439,3 +439,28 @@ Aquí se presentan algunas prácticas y directrices generales que muchos lugares
 * Mantenimiento de Registros: Las funerarias y crematorios generalmente están obligados a mantener registros precisos de los cuerpos bajo su cuidado, incluyendo información sobre cuándo recibieron el cuerpo, cuándo y cómo se preparó para su disposición final, y cuándo y a quién fue entregado.
 
 </details>
+
+<details>
+<summary> <b> Obtención de una Licencia o Permiso de Transporte Mortuorio: (haz clic para expandir/contraer) </b> </summary> <br>
+
+Los requisitos para obtener una licencia o permiso de transporte mortuorio pueden variar significativamente según el estado y la jurisdicción local dentro de los Estados Unidos. Generalmente, estas licencias están reguladas por los departamentos de salud estatales, comisiones de consejo funerario u agencias reguladoras similares. Aquí algunos requisitos comunes:
+
+* Licencia de Negocios: Antes de poder solicitar una licencia de transporte mortuorio, es posible que debas obtener una licencia de negocio y registrar el nombre de tu empresa con el gobierno estatal o local.
+
+* Capacitación/Educación: Algunas jurisdicciones requieren la finalización de un programa de capacitación o curso de certificación relacionado con el cuidado de la muerte, aunque esto es más común para los directores de funerarias que para el personal de transporte.
+
+* Capacitación en Salud y Seguridad: Puede que necesites demostrar que has recibido la capacitación adecuada en control de infecciones, manejo seguro de cuerpos y otros asuntos de salud y seguridad. Esto podría incluir la capacitación sobre patógenos transmitidos por la sangre de OSHA o programas similares.
+
+* Inspecciones: Es posible que tus vehículos y instalaciones de transporte necesiten pasar inspecciones para asegurarse de que cumplen con los estándares de sanidad y seguridad.
+
+* Verificación de Antecedentes: Comúnmente se requiere una verificación de antecedentes penales para los licenciatarios.
+
+* Seguro: La mayoría de las jurisdicciones requerirán prueba de seguro de responsabilidad civil, y a veces también se requieren tipos adicionales de cobertura de seguro.
+
+* Documentación: Puede que necesites proporcionar varios tipos de documentación, como una licencia de conducir, prueba de propiedad de tus vehículos y documentación de cualquier capacitación o certificación requerida.
+
+* Tarifas: Normalmente habrá tarifas asociadas con el proceso de solicitud.
+
+Cada estado o municipio tendrá sus propios requisitos específicos. Si estás interesado en obtener una licencia de transporte mortuorio, debes contactar a la autoridad reguladora apropiada en tu estado o área local para conocer los requisitos específicos.
+
+</details>
