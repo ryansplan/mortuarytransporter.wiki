@@ -401,3 +401,20 @@ El Estándar de Formaldehído de OSHA (29 CFR 1910.1048) establece varios requis
 * Procedimientos de Descontaminación: Después de la respuesta inmediata a una emergencia, deberían existir procedimientos para descontaminar el área y desechar de manera segura los materiales de desecho.
 
 </details>
+
+<details>
+<summary> <b> Estándar de Comunicación de Peligros de OSHA: (haz clic para expandir/contraer) </b> </summary> <br>
+
+El Estándar de Comunicación de Peligros (HCS), también conocido como "HazCom", es una regulación federal emitida por OSHA (29 CFR 1910.1200). El objetivo de este estándar es garantizar que se evalúen los riesgos de todos los productos químicos producidos o importados y que la información sobre sus peligros se transmita a los empleadores y empleados. Esta transmisión de información debe llevarse a cabo mediante programas integrales de comunicación de peligros, que deben incluir etiquetado de contenedores y otras formas de advertencia, hojas de datos de seguridad y capacitación para empleados. Aquí están los elementos clave:
+
+* Clasificación de Peligros: Los fabricantes e importadores de productos químicos deben determinar los riesgos de los productos químicos que producen o importan.
+
+* Hojas de Datos de Seguridad (SDS): Los fabricantes e importadores deben proporcionar Hojas de Datos de Seguridad (SDS) para cada producto químico peligroso a los usuarios finales para comunicar información sobre estos peligros. La información contenida en las SDS es en gran medida la misma que la MSDS, excepto que ahora se requiere que las SDS se presenten en un formato coherente y fácil de usar, con 16 secciones.
+
+* Etiquetado: Los fabricantes e importadores de productos químicos deben proporcionar una etiqueta que incluya una palabra de señal armonizada, pictograma y declaración de peligro para cada clase y categoría de peligro. También deben proporcionarse declaraciones de precaución.
+
+* Información y Capacitación: Los empleadores deben capacitar a los trabajadores sobre los nuevos elementos de la etiqueta y el formato de las hojas de datos de seguridad para facilitar el reconocimiento y la comprensión.
+
+Estas disposiciones se actualizaron en 2012 para alinearse con el Sistema Globalmente Armonizado de Clasificación y Etiquetado de Productos Químicos (GHS), lo que ayuda a garantizar una mayor calidad y coherencia en la clasificación y etiquetado de todos los productos químicos, y también a mejorar la comprensión de los trabajadores. Como resultado, los trabajadores tendrán mejor información disponible sobre el manejo seguro y el uso de productos químicos peligrosos, lo que les permitirá evitar lesiones y enfermedades relacionadas con la exposición a productos químicos peligrosos.
+
+</details>
