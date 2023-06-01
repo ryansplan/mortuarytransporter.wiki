@@ -296,3 +296,26 @@ Voici quelques domaines clés qui sont probablement pertinents pour les maisons 
 * Tenue de Registres : Les employeurs sont tenus de tenir des registres des blessures et maladies graves liées au travail. Certains incidents peuvent devoir être signalés aux autorités de l'inspection du travail.
 
 </details>
+
+<details>
+<summary> <b> L'Exposition au Formaldéhyde : (click to expand/collapse) </b> </summary> <br>
+
+Le formaldéhyde est un gaz incolore à l'odeur forte utilisé dans diverses industries, y compris la fabrication de matériaux de construction et de nombreux produits ménagers. Dans les maisons funéraires et les laboratoires médicaux, il est également utilisé comme désinfectant et conservateur. Le Ministère du Travail français est responsable de la régulation de la sécurité et de la santé au travail, ce qui englobe les industries manipulant du formaldéhyde, telles que les maisons funéraires.
+
+Voici les éléments clés pour prévenir l'exposition au formaldéhyde:
+
+* Limites d'exposition admissibles (LEA) : Les limites d'exposition au formaldéhyde pour les travailleurs sont réglementées. La LEA est généralement exprimée en parties de formaldéhyde par million de parties d'air (ppm) mesurées sur une moyenne pondérée dans le temps de 8 heures (TWA). La limite d'exposition à court terme (STEL) pour le formaldéhyde peut également être réglementée.
+
+* Surveillance de l'exposition : Les employeurs sont tenus de surveiller l'exposition des travailleurs qui peuvent être exposés au formaldéhyde à ou au-dessus du niveau d'action de 0,5 ppm ou du STEL de 2 ppm.
+
+* Protection respiratoire et équipement de protection individuelle (EPI) : Lorsque les contrôles d'ingénierie et les pratiques de travail ne peuvent pas réduire les niveaux de formaldéhyde en dessous des limites admissibles, les employeurs doivent fournir aux travailleurs des respirateurs appropriés. De plus, des vêtements de protection, des lunettes et des gants peuvent être nécessaires pour prévenir le contact avec la peau et les yeux.
+
+* Surveillance médicale : Si un travailleur est exposé au formaldéhyde au niveau d'action ou au-dessus, ou si le travailleur développe des signes et des symptômes de surexposition au formaldéhyde, l'employeur doit proposer un programme de surveillance médicale au travailleur.
+
+* Formation et éducation : Les employeurs sont tenus de former tous les travailleurs qui sont exposés à des concentrations de formaldéhyde de 0,1 ppm ou plus lors de leur première affectation et chaque fois qu'une nouvelle exposition au formaldéhyde est introduite dans la zone de travail. La formation doit inclure des informations sur les dangers pour la santé associés à l'exposition au formaldéhyde, l'objectif de la surveillance médicale, une description des opérations où le formaldéhyde est présent, et des instructions sur l'utilisation et les limites de l'EPI.
+
+* Tenue des registres : Les employeurs sont tenus de tenir des registres précis de l'exposition des employés au formaldéhyde et de la surveillance médicale.
+
+* Situations d'urgence : La réglementation couvre également les exigences pour les situations d'urgence telles que les déversements accidentels, les fuites ou d'autres occurrences inattendues qui peuvent entraîner une libération incontrôlée de formaldéhyde.
+
+</details>
