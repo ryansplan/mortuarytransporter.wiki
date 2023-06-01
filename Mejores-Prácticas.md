@@ -380,3 +380,24 @@ Aquí están los elementos clave de la norma de formaldehído:
 * Situaciones de Emergencia: La norma también cubre los requisitos para las emergencias, como derrames accidentales, fugas u otras ocurrencias inesperadas que puedan resultar en una liberación incontrolada de formaldehído.
 
 </details>
+
+<details>
+<summary> <b> Gestión de Situaciones de Emergencia Involucrando Formaldehído: (haz clic para expandir/colapsar) </b> </summary> <br>
+
+El Estándar de Formaldehído de OSHA (29 CFR 1910.1048) establece varios requisitos para la gestión de situaciones de emergencia que involucran formaldehído. Aquí algunos puntos clave:
+
+* Plan de Emergencia: Si existe la posibilidad de una emergencia que involucre formaldehído, los empleadores deben desarrollar e implementar un plan de respuesta a emergencias por escrito. Este plan debe detallar los procedimientos a seguir si se produce tal emergencia.
+
+* Capacitación de los Empleados: Los empleadores deben proporcionar capacitación a los empleados para que comprendan los procedimientos de emergencia, sepan cómo reaccionar en una emergencia y puedan llevar a cabo las tareas asignadas de manera eficaz.
+
+* Comunicación: El plan de emergencia también debe incluir métodos para alertar a los empleados sobre la situación de emergencia.
+
+* Primeros Auxilios y Procedimientos Médicos: El plan de emergencia debe incluir una lista de los procedimientos de primeros auxilios y médicos a seguir en caso de exposición al formaldehído. Esto incluye el lavado inmediato de los ojos y la piel en caso de contacto, y atención médica inmediata para cualquier exposición significativa.
+
+* Controles de Ingeniería: El plan debe incluir medidas para detener o minimizar fugas, derrames y liberaciones incontroladas de formaldehído, así como procedimientos para una limpieza segura y eliminación de residuos.
+
+* Protección Respiratoria y Equipo de Protección Personal (PPE): El plan debe abordar el uso de PPE adecuado, incluyendo protección respiratoria, durante las emergencias.
+
+* Procedimientos de Descontaminación: Después de la respuesta inmediata a una emergencia, deberían existir procedimientos para descontaminar el área y desechar de manera segura los materiales de desecho.
+
+</details>
