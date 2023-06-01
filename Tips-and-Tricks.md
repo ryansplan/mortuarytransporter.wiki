@@ -465,3 +465,29 @@ Here are some general practices and guidelines that many jurisdictions require:
 * Record Keeping: Funeral homes and crematoriums are generally required to keep accurate records of the bodies in their care, including information on when they received the body, when and how it was prepared for final disposition, and when and to whom it was released.
 
 </details>
+
+<details>
+
+<summary> <b> Obtaining a Mortuary Transport License or Permit: (click to expand/collapse) </b> </summary> <br>
+
+Requirements for obtaining a mortuary transport license or permit can vary significantly by state and local jurisdiction within the United States. Generally, these licenses are governed by state health departments, funeral board commissions, or similar regulatory agencies. Here are some common requirements:
+
+* Business License: Before you can apply for a mortuary transport license, you may need to obtain a business license and register your business name with your state or local government.
+
+* Training/Education: Some jurisdictions require the completion of a training program or certification course related to death care, though this is more common for funeral directors than transport personnel.
+
+* Health and Safety Training: You may need to demonstrate that you have received appropriate training in infection control, safe handling of bodies, and other health and safety matters. This could include OSHA Bloodborne Pathogens training or similar programs.
+
+* Inspections: Your transportation vehicles and facilities may need to pass inspections to ensure they meet sanitation and safety standards.
+
+* Background Check: A criminal background check is commonly required for licensees.
+
+* Insurance: Most jurisdictions will require proof of liability insurance, and sometimes additional types of insurance coverage as well.
+
+* Documentation: You may need to provide various types of documentation, such as a driver's license, proof of ownership for your vehicles, and documentation of any required training or certification.
+
+* Fees: There will typically be fees associated with the application process.
+
+Each state or municipality will have its own specific requirements. If you're interested in obtaining a mortuary transport license, you should contact the appropriate regulatory authority in your state or local area to find out the specific requirements.
+
+</details>
