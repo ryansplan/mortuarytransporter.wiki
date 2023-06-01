@@ -502,7 +502,7 @@ Here are some considerations:
 
 * Protective Clothing: Given that you're handling deceased individuals, it's also important to have protective clothing. This can include gloves, face masks or shields, gowns or coveralls, and potentially shoe covers. This protective clothing can help protect you from potential biohazards.
 
-* Comfortable, Practical, Supportive Footwear and/or Work Boots: Given that the job can involve heavy lifting and long periods of standing or walking, comfortable and practical footwear is key. Footwear and work boots to protect and stabilize your back. The footwear should also be closed-toe for safety purposes. Invest in a nice pair of formal work boots. 
+* Comfortable, Practical, Supportive Footwear and/or Work Boots: Given that the job can involve heavy lifting and long periods of standing or walking, comfortable and practical footwear is key. Footwear and work boots to protect and stabilize your back. The footwear should also be closed-toe for safety purposes. Invest in a nice pair of formal, orthopedic work boots. 
 
 * Identification: Some form of identification, such as a badge, might be required, especially when working in hospitals or other similar facilities.
 
