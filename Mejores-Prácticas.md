@@ -418,3 +418,24 @@ El Estándar de Comunicación de Peligros (HCS), también conocido como "HazCom"
 Estas disposiciones se actualizaron en 2012 para alinearse con el Sistema Globalmente Armonizado de Clasificación y Etiquetado de Productos Químicos (GHS), lo que ayuda a garantizar una mayor calidad y coherencia en la clasificación y etiquetado de todos los productos químicos, y también a mejorar la comprensión de los trabajadores. Como resultado, los trabajadores tendrán mejor información disponible sobre el manejo seguro y el uso de productos químicos peligrosos, lo que les permitirá evitar lesiones y enfermedades relacionadas con la exposición a productos químicos peligrosos.
 
 </details>
+
+<details>
+<summary> <b> Almacenamiento de Restos Humanos Antes de su Disposición Final: (haga clic para expandir/contraer) </b> </summary> <br>
+
+Las funerarias, morgues y crematorios están sujetos a una variedad de regulaciones en cuanto al almacenamiento de restos humanos antes de su disposición final, como el entierro o la cremación. Estas regulaciones pueden variar ampliamente de un lugar a otro, ya que generalmente son establecidas por la ley estatal o local en los Estados Unidos.
+
+Aquí se presentan algunas prácticas y directrices generales que muchos lugares exigen:
+
+* Refrigeración: En muchos casos, el cuerpo debe ser refrigerado dentro de un cierto número de horas después de la muerte si no se está preparando inmediatamente para su disposición final. El número exacto de horas puede variar, pero un requisito común es de 24 o 48 horas.
+
+* Embalsamamiento: Algunas jurisdicciones requieren el embalsamamiento si el cuerpo no se está refrigerando, o si no se está preparando para su disposición final dentro de un cierto periodo de tiempo. Sin embargo, otros lugares permiten excepciones a esta regla, especialmente por razones religiosas o culturales.
+
+* Identificación del Cuerpo: En casi todos los casos, el cuerpo debe ser debidamente identificado en todo momento mientras esté bajo la custodia de la funeraria o el crematorio. Esto a menudo implica el uso de etiquetas o pulseras de identificación.
+
+* Condiciones de Almacenamiento: Las regulaciones generalmente requieren que el cuerpo se almacene en condiciones limpias y sanitarias. Esto puede incluir requisitos para la limpieza y desinfección regular del área de almacenamiento.
+
+* Respeto por el Difunto: Muchos lugares tienen regulaciones o directrices que requieren que las funerarias y crematorios traten los cuerpos bajo su cuidado con dignidad y respeto. Esto puede incluir reglas sobre cómo se maneja, se mueve y se presenta el cuerpo para su visualización.
+
+* Mantenimiento de Registros: Las funerarias y crematorios generalmente están obligados a mantener registros precisos de los cuerpos bajo su cuidado, incluyendo información sobre cuándo recibieron el cuerpo, cuándo y cómo se preparó para su disposición final, y cuándo y a quién fue entregado.
+
+</details>
