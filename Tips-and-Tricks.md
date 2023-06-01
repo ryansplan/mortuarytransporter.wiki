@@ -443,3 +443,25 @@ The Hazard Communication Standard (HCS), also known as "HazCom," is a federal re
 These provisions were updated as of 2012 to align with the Globally Harmonized System of Classification and Labeling of Chemicals (GHS), helping to ensure improved quality and consistency in the classification and labeling of all chemicals, and also to enhance worker comprehension. As a result, workers will have better information available on the safe handling and use of hazardous chemicals, thereby allowing them to avoid injuries and illnesses related to exposures to hazardous chemicals.
 
 </details>
+
+<details>
+
+<summary> <b> Storing Human Remains Prior to Final Disposition: (click to expand/collapse) </b> </summary> <br>
+
+Funeral homes, mortuaries, morgues, and crematoriums are subject to a variety of regulations when it comes to storing human remains prior to final disposition, such as burial or cremation. These regulations can vary widely from place to place, as they are usually set by state or local law in the United States.
+
+Here are some general practices and guidelines that many jurisdictions require:
+
+* Refrigeration: In many cases, the body must be refrigerated within a certain number of hours after death if it is not being immediately prepared for final disposition. The exact number of hours can vary, but a common requirement is 24 or 48 hours.
+
+* Embalming: Some jurisdictions require embalming if the body is not being refrigerated, or if it is not being prepared for final disposition within a certain time frame. However, other places allow for exceptions to this rule, especially for religious or cultural reasons.
+
+* Body Identification: In nearly all cases, the body must be properly identified at all times while in the custody of the funeral home or crematorium. This often involves the use of identification tags or bracelets.
+
+* Storage Conditions: Regulations usually require that the body be stored in clean, sanitary conditions. This can include requirements for regular cleaning and disinfection of the storage area.
+
+* Respect for the Deceased: Many places have regulations or guidelines requiring funeral homes and crematoriums to treat the bodies in their care with dignity and respect. This can include rules about how the body is handled, moved, and presented for viewing.
+
+* Record Keeping: Funeral homes and crematoriums are generally required to keep accurate records of the bodies in their care, including information on when they received the body, when and how it was prepared for final disposition, and when and to whom it was released.
+
+</details>
