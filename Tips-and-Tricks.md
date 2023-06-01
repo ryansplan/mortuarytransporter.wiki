@@ -491,3 +491,19 @@ Requirements for obtaining a mortuary transport license or permit can vary signi
 Each state or municipality will have its own specific requirements. If you're interested in obtaining a mortuary transport license, you should contact the appropriate regulatory authority in your state or local area to find out the specific requirements.
 
 </details>
+
+<details>
+
+<summary> <b> Mortuary Transporter Attire: (click to expand/collapse) </b> </summary> <br>
+
+Here are some considerations:
+
+* Professional Appearance: As a mortuary transporter, you're often interacting with grieving families, so a professional appearance is generally necessary. This might mean wearing a uniform or other professional attire, such as a suit or other formal clothing. It's also important to maintain personal hygiene and cleanliness.
+
+* Protective Clothing: Given that you're handling deceased individuals, it's also important to have protective clothing. This can include gloves, face masks or shields, gowns or coveralls, and potentially shoe covers. This protective clothing can help protect you from potential biohazards.
+
+* Comfortable, Practical, Supportive Footwear and/or Work Boots: Given that the job can involve heavy lifting and long periods of standing or walking, comfortable and practical footwear is key. Footwear and work boots to protect and stabilize your back. The footwear should also be closed-toe for safety purposes. Invest in a nice pair of formal work boots. 
+
+* Identification: Some form of identification, such as a badge, might be required, especially when working in hospitals or other similar facilities.
+
+</details>
