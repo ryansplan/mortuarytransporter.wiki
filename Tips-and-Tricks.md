@@ -403,3 +403,25 @@ Here are the key elements of the Formaldehyde standard:
 * Emergency Situations: The standard also covers requirements for emergencies such as accidental spills, leaks, or other unexpected occurrences that may result in an uncontrolled release of formaldehyde.
 
 </details>
+
+<details>
+
+<summary> <b> Managing Emergency Situations Involving Formaldehyde: (click to expand/collapse) </b> </summary> <br>
+
+OSHA's Formaldehyde Standard (29 CFR 1910.1048) sets out several requirements for managing emergency situations involving formaldehyde. Here are some of the key points:
+
+* Emergency Plan: If there is a possibility of an emergency involving formaldehyde, employers must develop and implement a written emergency response plan. This plan should detail procedures to be followed if such an emergency occurs.
+
+* Employee Training: Employers must provide training to employees so they understand the emergency procedures, know how to react in an emergency, and can carry out assigned tasks effectively.
+
+* Communication: The emergency plan should also include methods for alerting employees to the emergency situation.
+
+* First Aid and Medical Procedures: The emergency plan must include a list of first-aid and medical procedures to be followed in the event of exposure to formaldehyde. This includes immediate flushing of the eyes and skin in case of contact, and immediate medical attention for any significant exposure.
+
+* Engineering Controls: The plan should include measures to stop or minimize leaks, spills, and uncontrolled releases of formaldehyde, as well as procedures for safe cleanup and waste disposal.
+
+* Respiratory Protection and Personal Protective Equipment (PPE): The plan must address the use of appropriate PPE, including respiratory protection, during emergencies.
+
+* Decontamination Procedures: After the immediate response to an emergency, there should be procedures in place for decontaminating the area and safely disposing of waste material.
+
+</details>
