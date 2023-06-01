@@ -425,3 +425,21 @@ OSHA's Formaldehyde Standard (29 CFR 1910.1048) sets out several requirements fo
 * Decontamination Procedures: After the immediate response to an emergency, there should be procedures in place for decontaminating the area and safely disposing of waste material.
 
 </details>
+
+<details>
+
+<summary> <b> OHSA's Hazard Communication Standard: (click to expand/collapse) </b> </summary> <br>
+
+The Hazard Communication Standard (HCS), also known as "HazCom," is a federal regulation issued by OSHA (29 CFR 1910.1200). The intent of the standard is to ensure that the hazards of all chemicals produced or imported are evaluated and that information concerning their hazards is transmitted to employers and employees. This transmittal of information is to be accomplished by means of comprehensive hazard communication programs, which are to include container labeling and other forms of warning, safety data sheets, and employee training. Here are the key elements:
+
+* Hazard Classification: Chemical manufacturers and importers are required to determine the hazards of the chemicals they produce or import.
+
+* Safety Data Sheets (SDS): Manufacturers and importers must provide Safety Data Sheets (SDSs) for each hazardous chemical to downstream users to communicate information on these hazards. The information contained in the SDS is largely the same as the MSDS, except now the SDSs are required to be presented in a consistent user-friendly, 16-section format.
+
+* Labeling: Chemical manufacturers and importers must provide a label that includes a harmonized signal word, pictogram, and hazard statement for each hazard class and category. Precautionary statements must also be provided.
+
+* Information and Training: Employers must train workers on the new label elements and safety data sheets format to facilitate recognition and understanding.
+
+These provisions were updated as of 2012 to align with the Globally Harmonized System of Classification and Labeling of Chemicals (GHS), helping to ensure improved quality and consistency in the classification and labeling of all chemicals, and also to enhance worker comprehension. As a result, workers will have better information available on the safe handling and use of hazardous chemicals, thereby allowing them to avoid injuries and illnesses related to exposures to hazardous chemicals.
+
+</details>
