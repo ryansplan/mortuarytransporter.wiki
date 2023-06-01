@@ -379,3 +379,27 @@ Here are a few key OSHA standards that are likely relevant to funeral homes:
 * Recordkeeping (29 CFR 1904): OSHA requires certain employers to keep records of serious work-related injuries and illnesses.
 
 </details>
+
+<details>
+
+<summary> <b> OSHA Formaldehyde Standard: (click to expand/collapse) </b> </summary> <br>
+
+The OSHA Formaldehyde standard (29 CFR 1910.1048) was established to protect employees from the hazards of formaldehyde exposure. Formaldehyde is a colorless, strong-smelling gas that is used in a variety of industries, including the manufacture of building materials and many household products. In funeral homes and medical labs, it's also used as a disinfectant and preservative.
+
+Here are the key elements of the Formaldehyde standard:
+
+* Permissible Exposure Limits (PELs): OSHA sets limits on the amount of formaldehyde to which workers can be exposed. The PEL is 0.75 parts formaldehyde per million parts of air (0.75 ppm) measured as an 8-hour time-weighted average (TWA). The short-term exposure limit (STEL) for formaldehyde is 2 parts per million (2 ppm) over a 15-minute sampling period.
+
+* Exposure Monitoring: Employers are required to monitor exposure for workers who may be exposed to formaldehyde at or above the action level of 0.5 ppm or the STEL of 2 ppm.
+
+* Respiratory Protection and Personal Protective Equipment (PPE): When engineering and work practice controls cannot reduce formaldehyde levels to below permissible limits, employers must provide workers with appropriate respirators. In addition, protective clothing, eyewear, and gloves may be necessary to prevent skin and eye contact.
+
+* Medical Surveillance: If a worker is exposed to formaldehyde at the action level or above, or if the worker develops signs and symptoms of overexposure to formaldehyde, the employer must offer a medical surveillance program to the worker.
+
+* Training and Education: Employers are required to train all workers who are exposed to formaldehyde concentrations of 0.1 ppm or more at the time of initial job assignment and whenever a new exposure to formaldehyde is introduced into the work area. The training must include information about the health hazards associated with formaldehyde exposure, the purpose of medical surveillance, a description of operations where formaldehyde is present, and instructions on the use and limitations of PPE.
+
+* Recordkeeping: Employers are required to keep accurate records of employee exposure to formaldehyde and medical surveillance.
+
+* Emergency Situations: The standard also covers requirements for emergencies such as accidental spills, leaks, or other unexpected occurrences that may result in an uncontrolled release of formaldehyde.
+
+</details>
