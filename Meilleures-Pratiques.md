@@ -408,7 +408,7 @@ Les exigences pour obtenir une licence ou un permis de transport mortuaire peuve
 
 * Vérification des antécédents : Une vérification des antécédents criminels est couramment requise pour les titulaires de licence.
 
-Assurance : La plupart des juridictions exigeront une preuve d'assurance de responsabilité civile, et parfois des types supplémentaires de couverture d'assurance.
+* Assurance : La plupart des juridictions exigeront une preuve d'assurance de responsabilité civile, et parfois des types supplémentaires de couverture d'assurance.
 
 * Documentation : Vous devrez peut-être fournir divers types de documentation, tels qu'un permis de conduire, une preuve de propriété de vos véhicules, et la documentation de toute formation ou certification requise.
 
