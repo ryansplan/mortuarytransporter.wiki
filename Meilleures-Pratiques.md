@@ -354,3 +354,20 @@ Le Ministère du Travail français impose plusieurs exigences pour la gestion de
 * Procédures de décontamination : Après la réponse immédiate à une urgence, il devrait y avoir des procédures en place pour décontaminer la zone et éliminer en toute sécurité les matériaux de déchets.
 
 </details>
+
+<details>
+<summary> <b> Normes de Communication de Dangers de l'ANSES : (cliquez pour développer/réduire) </b> </summary> <br>
+
+La Norme de Communication de Dangers, également connue sous le nom de "HazCom", est une réglementation émise par l'ANSES (Agence Nationale de Sécurité Sanitaire de l'Alimentation, de l'Environnement et du Travail). L'objectif de cette norme est de garantir que les dangers de tous les produits chimiques produits ou importés sont évalués et que les informations concernant ces dangers sont transmises aux employeurs et aux employés. Cette transmission d'informations doit se faire par le biais de programmes complets de communication de dangers, qui comprennent l'étiquetage des contenants et d'autres formes d'avertissement, des fiches de données de sécurité, et la formation des employés. Voici les éléments clés :
+
+* Classification des Dangers : Les fabricants et les importateurs de produits chimiques sont tenus de déterminer les dangers des produits chimiques qu'ils produisent ou importent.
+
+* Fiches de Données de Sécurité (FDS) : Les fabricants et importateurs doivent fournir des Fiches de Données de Sécurité (FDS) pour chaque produit chimique dangereux, afin de communiquer les informations sur ces dangers. Les informations contenues dans la FDS sont largement les mêmes que celles du MSDS, à l'exception du fait que les FDS doivent désormais être présentées dans un format convivial et uniforme de 16 sections.
+
+* Étiquetage : Les fabricants et importateurs de produits chimiques doivent fournir une étiquette qui comprend un mot signalétique harmonisé, un pictogramme, et une déclaration de danger pour chaque classe et catégorie de danger. Des déclarations de précaution doivent également être fournies.
+
+* Information et Formation : Les employeurs doivent former les travailleurs sur les nouveaux éléments de l'étiquette et le format des fiches de données de sécurité pour faciliter la reconnaissance et la compréhension.
+
+Ces dispositions ont été mises à jour en 2012 pour s'aligner sur le Système Global Harmonisé de Classification et d'Étiquetage des Produits Chimiques (SGH), contribuant ainsi à garantir une meilleure qualité et une meilleure cohérence dans la classification et l'étiquetage de tous les produits chimiques, et également à améliorer la compréhension des travailleurs. Par conséquent, les travailleurs disposeront d'informations améliorées sur la manipulation et l'utilisation sécuritaires des produits chimiques dangereux, ce qui leur permettra d'éviter les blessures et les maladies liées à l'exposition à des produits chimiques dangereux.
+
+</details>
