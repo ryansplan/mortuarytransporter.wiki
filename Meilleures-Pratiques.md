@@ -392,3 +392,28 @@ Voici quelques pratiques et directives générales que de nombreuses juridiction
 * Tenue des registres : Les maisons funéraires et les crématoriums sont généralement tenus de conserver des registres précis des corps en leur possession, y compris des informations sur le moment où ils ont reçu le corps, quand et comment il a été préparé pour la disposition finale, et quand et à qui il a été remis.
 
 </details>
+
+<details>
+<summary> <b> Obtenir une licence ou un permis de transport mortuaire : (cliquez pour développer/réduire) </b> </summary> <br>
+
+Les exigences pour obtenir une licence ou un permis de transport mortuaire peuvent varier considérablement selon la juridiction en France et au Canada. Généralement, ces licences sont régies par les départements de santé, les commissions de réglementation des funérailles, ou des agences réglementaires similaires. Voici quelques exigences courantes :
+
+* Licence commerciale : Avant de pouvoir demander une licence de transport mortuaire, vous devrez peut-être obtenir une licence commerciale et enregistrer le nom de votre entreprise auprès de votre gouvernement local.
+
+* Formation / Éducation : Certaines juridictions exigent l'achèvement d'un programme de formation ou d'un cours de certification lié aux soins funéraires, bien que cela soit plus courant pour les directeurs de funérailles que pour le personnel de transport.
+
+* Formation en santé et sécurité : Vous devrez peut-être démontrer que vous avez reçu une formation appropriée en contrôle des infections, en manipulation sécuritaire des corps et dans d'autres questions de santé et de sécurité. Cela pourrait inclure une formation sur les pathogènes transmissibles par le sang de l'OSHA ou des programmes similaires.
+
+* Inspections : Vos véhicules de transport et vos installations devront peut-être passer des inspections pour s'assurer qu'ils respectent les normes de salubrité et de sécurité.
+
+* Vérification des antécédents : Une vérification des antécédents criminels est couramment requise pour les titulaires de licence.
+
+Assurance : La plupart des juridictions exigeront une preuve d'assurance de responsabilité civile, et parfois des types supplémentaires de couverture d'assurance.
+
+* Documentation : Vous devrez peut-être fournir divers types de documentation, tels qu'un permis de conduire, une preuve de propriété de vos véhicules, et la documentation de toute formation ou certification requise.
+
+* Frais : Il y aura généralement des frais associés au processus de demande.
+
+Chaque région ou municipalité aura ses propres exigences spécifiques. Si vous êtes intéressé par l'obtention d'une licence de transport mortuaire, vous devriez contacter l'autorité réglementaire appropriée dans votre région pour connaître les exigences spécifiques.
+
+</details> 
