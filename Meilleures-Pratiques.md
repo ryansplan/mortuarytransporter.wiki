@@ -298,7 +298,7 @@ Voici quelques normes clés de santé et de sécurité au travail qui sont proba
 <details>
 <summary> <b> L'Exposition au Formaldéhyde : (click to expand/collapse) </b> </summary> <br>
 
-Le formaldéhyde est un gaz incolore à l'odeur forte utilisé dans diverses industries, y compris la fabrication de matériaux de construction et de nombreux produits ménagers. Dans les maisons funéraires et les laboratoires médicaux, il est également utilisé comme désinfectant et conservateur. Le Ministère du Travail français est responsable de la régulation de la sécurité et de la santé au travail, ce qui englobe les industries manipulant du formaldéhyde, telles que les maisons funéraires.
+Le formaldéhyde est un gaz incolore à l'odeur forte utilisé dans diverses industries, y compris la fabrication de matériaux de construction et de nombreux produits ménagers. Dans les maisons funéraires et les laboratoires médicaux, il est également utilisé comme désinfectant et conservateur. Les pompes funèbres sont responsables de la régulation de la sécurité et de la santé au travail, ce qui comprend la manipulation du formaldéhyde
 
 Voici les éléments clés pour prévenir l'exposition au formaldéhyde:
 
