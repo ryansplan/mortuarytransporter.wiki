@@ -277,11 +277,9 @@ De plus, il est important de suivre les précautions universelles, qui sont une 
 </details>
 
 <details>
-<summary> <b> Le Ministère du Travail français et les maisons funéraires : (cliquez pour développer/réduire) </b> </summary> <br>
+<summary> <b> Normes de santé et de sécurité au travail dans les pompes funèbres : (cliquez pour développer/réduire) </b> </summary> <br>
 
-Le Ministère du Travail français, par le biais de son département de l'Inspection du Travail, supervise l'application des lois du travail, y compris les normes de santé et de sécurité au travail dans les maisons funéraires.
-
-Voici quelques domaines clés qui sont probablement pertinents pour les maisons funéraires :
+Voici quelques normes clés de santé et de sécurité au travail qui sont probablement pertinentes pour les pompes funèbres :
 
 * Protection contre les Pathogènes Transmissibles par le Sang : Les employés susceptibles d'être en contact avec du sang et d'autres matériaux potentiellement infectieux doivent être correctement protégés. Cela pourrait inclure l'utilisation d'équipements de protection individuelle (EPI), l'application de précautions universelles et le suivi de procédures appropriées en cas d'exposition.
 
