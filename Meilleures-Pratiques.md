@@ -356,9 +356,9 @@ Le Ministère du Travail français impose plusieurs exigences pour la gestion de
 </details>
 
 <details>
-<summary> <b> Normes de Communication de Dangers de l'ANSES : (cliquez pour développer/réduire) </b> </summary> <br>
+<summary> <b> Normes de Communication de Dangers : (cliquez pour développer/réduire) </b> </summary> <br>
 
-La Norme de Communication de Dangers, également connue sous le nom de "HazCom", est une réglementation émise par l'ANSES (Agence Nationale de Sécurité Sanitaire de l'Alimentation, de l'Environnement et du Travail). L'objectif de cette norme est de garantir que les dangers de tous les produits chimiques produits ou importés sont évalués et que les informations concernant ces dangers sont transmises aux employeurs et aux employés. Cette transmission d'informations doit se faire par le biais de programmes complets de communication de dangers, qui comprennent l'étiquetage des contenants et d'autres formes d'avertissement, des fiches de données de sécurité, et la formation des employés. Voici les éléments clés :
+L'objectif de cette norme est de garantir que les dangers de tous les produits chimiques produits ou importés sont évalués et que les informations concernant ces dangers sont transmises aux employeurs et aux employés. Cette transmission d'informations doit se faire par le biais de programmes complets de communication de dangers, qui comprennent l'étiquetage des contenants et d'autres formes d'avertissement, des fiches de données de sécurité, et la formation des employés. Voici les éléments clés :
 
 * Classification des Dangers : Les fabricants et les importateurs de produits chimiques sont tenus de déterminer les dangers des produits chimiques qu'ils produisent ou importent.
 
