@@ -298,7 +298,23 @@ Voici quelques normes clés de santé et de sécurité au travail qui sont proba
 <details>
 <summary> <b> L'Exposition au Formaldéhyde : (click to expand/collapse) </b> </summary> <br>
 
-Le formaldéhyde est un gaz incolore à l'odeur forte utilisé dans diverses industries, y compris la fabrication de matériaux de construction et de nombreux produits ménagers. Dans les maisons funéraires et les laboratoires médicaux, il est également utilisé comme désinfectant et conservateur. Les pompes funèbres sont responsables de la régulation de la sécurité et de la santé au travail, ce qui comprend la manipulation du formaldéhyde
+Le formaldéhyde est un gaz incolore à l'odeur forte utilisé dans diverses industries, y compris la fabrication de matériaux de construction et de nombreux produits ménagers. Dans les maisons funéraires et les laboratoires médicaux, il est également utilisé comme désinfectant et conservateur. Les pompes funèbres sont responsables de la régulation de la sécurité et de la santé au travail, ce qui comprend la manipulation du formaldéhyde.
+
+L'exposition au formaldéhyde peut avoir plusieurs effets sur la santé, qui peuvent varier en fonction du niveau et de la durée de l'exposition. Voici quelques effets potentiels :
+
+* Irritation des Yeux, du Nez et de la Gorge : Même une exposition de courte durée au formaldéhyde peut provoquer une irritation des yeux, du nez et de la gorge, ainsi que des toux et des sifflements. Les yeux peuvent devenir irrités et larmoyants, et la peau peut également être irritée ou provoquer une réaction allergique.
+
+* Problèmes Respiratoires : Une exposition prolongée ou à des niveaux élevés peut provoquer des problèmes respiratoires tels que la bronchite, la pneumonie et l'œdème pulmonaire. Le formaldéhyde est également connu pour exacerber les conditions préexistantes comme l'asthme.
+
+* Cancer : L'Agence Internationale de Recherche sur le Cancer (IARC) classe le formaldéhyde comme un cancérogène pour l'homme. Une exposition prolongée a été associée à certains types de cancers, notamment le cancer du nasopharynx et la leucémie. Cependant, ces risques sont généralement associés à des niveaux élevés d'exposition sur une longue période.
+
+* Système Nerveux : Certaines personnes exposées à des niveaux élevés de formaldéhyde peuvent ressentir des maux de tête et des nausées. Dans les cas extrêmes, l'exposition peut conduire à l'inconscience.
+
+Si une personne est exposée au formaldéhyde, il est important de respirer immédiatement de l'air frais et de chercher une aide médicale si les symptômes persistent. Si le formaldéhyde a été en contact avec la peau ou les yeux, ils doivent être rincés abondamment à l'eau. Il est également essentiel d'enlever tout vêtement qui pourrait avoir été contaminé.
+
+Il convient de noter que le formaldéhyde est également produit naturellement dans le corps humain, mais à des niveaux bien inférieurs à ceux qui causent ces effets néfastes.
+
+Ces effets potentiels sur la santé soulignent l'importance de respecter les réglementations en matière de sécurité au travail lorsqu'on travaille avec du formaldéhyde, y compris une ventilation appropriée, l'utilisation d'équipements de protection et le respect des limites d'exposition.
 
 Voici les éléments clés pour prévenir l'exposition au formaldéhyde:
 
