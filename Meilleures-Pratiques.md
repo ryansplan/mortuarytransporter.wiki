@@ -371,3 +371,24 @@ L'objectif de cette norme est de garantir que les dangers de tous les produits c
 Ces dispositions ont été mises à jour en 2012 pour s'aligner sur le Système Global Harmonisé de Classification et d'Étiquetage des Produits Chimiques (SGH), contribuant ainsi à garantir une meilleure qualité et une meilleure cohérence dans la classification et l'étiquetage de tous les produits chimiques, et également à améliorer la compréhension des travailleurs. Par conséquent, les travailleurs disposeront d'informations améliorées sur la manipulation et l'utilisation sécuritaires des produits chimiques dangereux, ce qui leur permettra d'éviter les blessures et les maladies liées à l'exposition à des produits chimiques dangereux.
 
 </details>
+
+<details>
+<summary> <b> Conservation des corps avant disposition finale : (cliquez pour développer/réduire) </b> </summary> <br>
+
+Les maisons funéraires, les morgues et les crématoriums sont soumis à diverses réglementations concernant la conservation des corps avant leur disposition finale, comme l'inhumation ou la crémation. 
+
+Voici quelques pratiques et directives générales que de nombreuses juridictions exigent :
+
+* Réfrigération : Dans de nombreux cas, le corps doit être réfrigéré dans un certain nombre d'heures après le décès s'il n'est pas immédiatement préparé pour la disposition finale. Le nombre exact d'heures peut varier, mais une exigence commune est de 24 ou 48 heures.
+
+* Embaumement : Certaines juridictions exigent l'embaumement si le corps n'est pas réfrigéré, ou s'il n'est pas préparé pour la disposition finale dans un certain délai. Cependant, d'autres lieux autorisent des exceptions à cette règle, surtout pour des raisons religieuses ou culturelles.
+
+* Identification du corps : Dans presque tous les cas, le corps doit être correctement identifié à tout moment pendant qu'il est sous la garde de la maison funéraire ou du crématorium. Cela implique souvent l'utilisation de tags ou de bracelets d'identification.
+
+* Conditions de conservation : Les réglementations exigent généralement que le corps soit conservé dans des conditions propres et hygiéniques. Cela peut inclure des exigences pour le nettoyage régulier et la désinfection de l'aire de conservation.
+
+* Respect des défunts : De nombreux endroits ont des réglementations ou des directives exigeant que les maisons funéraires et les crématoriums traitent les corps en leur possession avec dignité et respect. Cela peut inclure des règles sur la manière dont le corps est manipulé, déplacé et présenté pour la visualisation.
+
+* Tenue des registres : Les maisons funéraires et les crématoriums sont généralement tenus de conserver des registres précis des corps en leur possession, y compris des informations sur le moment où ils ont reçu le corps, quand et comment il a été préparé pour la disposition finale, et quand et à qui il a été remis.
+
+</details>
