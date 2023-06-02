@@ -406,6 +406,28 @@ Here are the key elements of the Formaldehyde standard:
 
 <details>
 
+<summary> <b> Exposure to Formaldehyde: (click to expand/collapse) </b> </summary> <br>
+
+Exposure to formaldehyde can have several health effects, which can vary depending on the level and duration of exposure. Here are some potential effects:
+
+* Eye, Nose, and Throat Irritation: Even short-term exposure to formaldehyde can cause irritation of the eyes, nose, and throat, as well as cause coughing and wheezing. The eyes can become itchy and watery, and the skin can also become irritated or cause an allergic reaction.
+
+* Respiratory Problems: Prolonged or high-level exposure can cause respiratory problems such as bronchitis, pneumonia, and pulmonary edema. Formaldehyde is also known to exacerbate pre-existing conditions such as asthma.
+
+* Cancer: The International Agency for Research on Cancer (IARC) classifies formaldehyde as a human carcinogen. Prolonged exposure has been linked to certain types of cancers, including nasopharyngeal cancer and leukemia. However, these risks are usually associated with high levels of exposure over a long period.
+
+* Nervous System: Some people exposed to high levels of formaldehyde may experience headaches and nausea. In extreme cases, exposure can lead to unconsciousness.
+
+If a person is exposed to formaldehyde, it is important to get fresh air immediately and seek medical attention if symptoms persist. If formaldehyde has come into contact with the skin or eyes, they should be rinsed thoroughly with water. It's also essential to remove any clothing that may have been contaminated.
+
+It's worth noting that formaldehyde is also produced naturally in the human body, but at levels far lower than those which cause these harmful effects.
+
+These potential health effects underline the importance of adhering to occupational safety regulations when working with formaldehyde, including proper ventilation, use of protective equipment, and adherence to exposure limits.
+
+</details>
+
+<details>
+
 <summary> <b> Managing Emergency Situations Involving Formaldehyde: (click to expand/collapse) </b> </summary> <br>
 
 OSHA's Formaldehyde Standard (29 CFR 1910.1048) sets out several requirements for managing emergency situations involving formaldehyde. Here are some of the key points:
@@ -525,5 +547,27 @@ Mortuary transporters provide a number of crucial services that can have signifi
 * Streamlined Process: By ensuring the efficient transportation of human remains from the place of death to the funeral home or crematorium, mortuary transporters contribute to streamlining the overall process of death care, thereby helping families during a challenging time.
 
 * Cultural Sensitivity: Mortuary transporters often need to be aware of and sensitive to different cultural practices and religious beliefs about handling the deceased, thereby playing a key role in fostering community diversity and inclusion.
+
+</details>
+
+<details>
+
+<summary> <b> Exposure to Formaldehyde: (click to expand/collapse) </b> </summary> <br>
+
+Exposure to formaldehyde can have several health effects, which can vary depending on the level and duration of exposure. Here are some potential effects:
+
+* Eye, Nose, and Throat Irritation: Even short-term exposure to formaldehyde can cause irritation of the eyes, nose, and throat, as well as cause coughing and wheezing. The eyes can become itchy and watery, and the skin can also become irritated or cause an allergic reaction.
+
+* Respiratory Problems: Prolonged or high-level exposure can cause respiratory problems such as bronchitis, pneumonia, and pulmonary edema. Formaldehyde is also known to exacerbate pre-existing conditions such as asthma.
+
+* Cancer: The International Agency for Research on Cancer (IARC) classifies formaldehyde as a human carcinogen. Prolonged exposure has been linked to certain types of cancers, including nasopharyngeal cancer and leukemia. However, these risks are usually associated with high levels of exposure over a long period.
+
+* Nervous System: Some people exposed to high levels of formaldehyde may experience headaches and nausea. In extreme cases, exposure can lead to unconsciousness.
+
+If a person is exposed to formaldehyde, it is important to get fresh air immediately and seek medical attention if symptoms persist. If formaldehyde has come into contact with the skin or eyes, they should be rinsed thoroughly with water. It's also essential to remove any clothing that may have been contaminated.
+
+It's worth noting that formaldehyde is also produced naturally in the human body, but at levels far lower than those which cause these harmful effects.
+
+These potential health effects underline the importance of adhering to occupational safety regulations when working with formaldehyde, including proper ventilation, use of protective equipment, and adherence to exposure limits.
 
 </details>
