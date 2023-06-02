@@ -319,3 +319,24 @@ Voici les éléments clés pour prévenir l'exposition au formaldéhyde:
 * Situations d'urgence : La réglementation couvre également les exigences pour les situations d'urgence telles que les déversements accidentels, les fuites ou d'autres occurrences inattendues qui peuvent entraîner une libération incontrôlée de formaldéhyde.
 
 </details>
+
+<details>
+<summary> <b> Gestion des situations d'urgence impliquant du formaldéhyde : (click to expand/collapse) </b> </summary> <br>
+
+Le Ministère du Travail français impose plusieurs exigences pour la gestion des situations d'urgence impliquant du formaldéhyde. Voici quelques points clés :
+
+* Plan d'urgence : Si une situation d'urgence impliquant du formaldéhyde est possible, les employeurs doivent développer et mettre en œuvre un plan d'intervention d'urgence écrit. Ce plan doit détailler les procédures à suivre si une telle urgence se produit.
+
+* Formation des employés : Les employeurs doivent fournir une formation aux employés pour qu'ils comprennent les procédures d'urgence, sachent comment réagir en cas d'urgence, et puissent accomplir efficacement les tâches qui leur sont assignées.
+
+* Communication : Le plan d'urgence doit également inclure des méthodes pour alerter les employés en cas de situation d'urgence.
+
+* Premiers soins et procédures médicales : Le plan d'urgence doit comprendre une liste des premiers soins et des procédures médicales à suivre en cas d'exposition au formaldéhyde. Cela inclut le lavage immédiat des yeux et de la peau en cas de contact, et une attention médicale immédiate pour toute exposition significative.
+
+* Contrôles d'ingénierie : Le plan doit inclure des mesures pour arrêter ou minimiser les fuites, les déversements, et les libérations incontrôlées de formaldéhyde, ainsi que des procédures pour un nettoyage sûr et l'élimination des déchets.
+
+* Protection respiratoire et équipement de protection individuelle (EPI) : Le plan doit aborder l'utilisation de l'EPI approprié, y compris la protection respiratoire, lors des urgences.
+
+* Procédures de décontamination : Après la réponse immédiate à une urgence, il devrait y avoir des procédures en place pour décontaminer la zone et éliminer en toute sécurité les matériaux de déchets.
+
+</details>
