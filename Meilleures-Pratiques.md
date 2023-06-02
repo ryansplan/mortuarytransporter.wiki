@@ -417,3 +417,18 @@ Les exigences pour obtenir une licence ou un permis de transport mortuaire peuve
 Chaque région ou municipalité aura ses propres exigences spécifiques. Si vous êtes intéressé par l'obtention d'une licence de transport mortuaire, vous devriez contacter l'autorité réglementaire appropriée dans votre région pour connaître les exigences spécifiques.
 
 </details> 
+
+<details>
+<summary> <b> Tenue du Transporteur Mortuaire : (cliquez pour développer/réduire) </b> </summary> <br>
+
+Voici quelques considérations :
+
+* Apparence Professionnelle : En tant que transporteur mortuaire, vous interagissez souvent avec des familles en deuil, une apparence professionnelle est donc généralement nécessaire. Cela peut signifier le port d'un uniforme ou d'autres vêtements professionnels, comme un costume ou d'autres vêtements formels. Il est également important de maintenir une hygiène personnelle et une propreté.
+
+* Vêtements de Protection : Étant donné que vous manipulez des individus décédés, il est également important de disposer de vêtements de protection. Cela peut inclure des gants, des masques ou des écrans faciaux, des blouses ou des combinaisons, et potentiellement des couvre-chaussures. Ces vêtements de protection peuvent vous aider à vous protéger contre d'éventuels biohazards.
+
+* Chaussures Confortables, Pratiques, Orthopédiques et/ou Bottes de Travail : Étant donné que le travail peut impliquer des charges lourdes et de longues périodes de station debout ou de marche, des chaussures confortables et pratiques sont essentielles. Les chaussures et les bottes de travail pour protéger et stabiliser votre dos. Les chaussures doivent également être fermées pour des raisons de sécurité. Investissez dans une belle paire de bottes de travail formelles et orthopédiques.
+
+* Identification : Une certaine forme d'identification, comme un badge, pourrait être nécessaire, surtout lorsque vous travaillez dans des hôpitaux ou d'autres installations similaires.
+
+</details>
