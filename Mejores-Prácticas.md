@@ -382,6 +382,28 @@ Aquí están los elementos clave de la norma de formaldehído:
 </details>
 
 <details>
+<summary> <b> Exposición al Formaldehído: (haz clic para expandir/colapsar) </b> </summary> <br>
+
+La exposición al formaldehído puede tener varios efectos en la salud, que pueden variar dependiendo del nivel y la duración de la exposición. Aquí se mencionan algunos posibles efectos:
+
+Irritación de los Ojos, Nariz y Garganta: Incluso la exposición a corto plazo al formaldehído puede causar irritación en los ojos, nariz y garganta, así como tos y sibilancias. Los ojos pueden picar y llorar, y la piel también puede irritarse o causar una reacción alérgica.
+
+Problemas Respiratorios: La exposición prolongada o de alto nivel puede causar problemas respiratorios como bronquitis, neumonía y edema pulmonar. Se sabe que el formaldehído exacerba condiciones preexistentes como el asma.
+
+Cáncer: La Agencia Internacional para la Investigación sobre el Cáncer (IARC) clasifica el formaldehído como un carcinógeno humano. La exposición prolongada se ha relacionado con ciertos tipos de cáncer, incluyendo el cáncer nasofaríngeo y la leucemia. Sin embargo, estos riesgos suelen estar asociados con niveles altos de exposición durante un largo periodo.
+
+Sistema Nervioso: Algunas personas expuestas a altos niveles de formaldehído pueden experimentar dolores de cabeza y náuseas. En casos extremos, la exposición puede llevar a la pérdida de conciencia.
+
+Si una persona está expuesta al formaldehído, es importante que respire aire fresco de inmediato y busque atención médica si los síntomas persisten. Si el formaldehído ha entrado en contacto con la piel o los ojos, estos deben enjuagarse bien con agua. También es esencial quitar cualquier ropa que pueda haberse contaminado.
+
+Vale la pena señalar que el formaldehído también se produce naturalmente en el cuerpo humano, pero a niveles mucho más bajos que los que causan estos efectos perjudiciales.
+
+Estos posibles efectos en la salud subrayan la importancia de adherirse a las regulaciones de seguridad ocupacional al trabajar con formaldehído, incluyendo una ventilación adecuada, el uso de equipos de protección y el cumplimiento de los límites de exposición.
+
+</details>
+
+
+<details>
 <summary> <b> Gestión de Situaciones de Emergencia Involucrando Formaldehído: (haz clic para expandir/colapsar) </b> </summary> <br>
 
 El Estándar de Formaldehído de OSHA (29 CFR 1910.1048) establece varios requisitos para la gestión de situaciones de emergencia que involucran formaldehído. Aquí algunos puntos clave:
