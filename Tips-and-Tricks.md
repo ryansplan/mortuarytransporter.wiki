@@ -297,6 +297,32 @@ In addition, it's important to follow universal precautions, which is an approac
 
 <details>
 
+<summary> <b> OSHA, or the Occupational Safety and Health Administration: (click to expand/collapse) </b> </summary> <br>
+
+OSHA, or the Occupational Safety and Health Administration, is an agency of the United States Department of Labor. It was created in 1970 by the Occupational Safety and Health Act, signed into law by President Richard M. Nixon. OSHA's mission is to ensure safe and healthy working conditions for working men and women by setting and enforcing standards and by providing training, outreach, education, and assistance.
+
+The seven main functions of OSHA are:
+
+1. Setting Standards: OSHA develops health and safety standards that employers must follow to ensure the health and safety of their employees.
+
+2. Inspection: OSHA conducts workplace inspections to ensure that employers are complying with the standards set forth. These inspections may be scheduled or could be a result of a reported violation or workplace incident.
+
+3. Enforcement: When a workplace is found to be in violation of OSHA standards, OSHA has the authority to issue citations and fines, and may require the workplace to correct the violations.
+
+4. Training and Education: OSHA provides training programs to improve knowledge of occupational safety and health. They also provide educational materials and resources.
+
+5. Outreach: OSHA conducts outreach to inform and educate employers and workers about safety and health in the workplace, often providing guidance on complying with OSHA standards.
+
+6. Establishing Partnerships and Alliances: OSHA works with businesses, trade associations, unions, and other groups to leverage resources and expertise to develop compliance assistance tools and share information with employers and employees to help prevent workplace injuries and illnesses.
+
+7. Consultation Services: OSHA offers free and confidential advice to small and medium-sized businesses, providing trusted and personalized advice on workplace safety and health issues.
+
+By carrying out these functions, OSHA plays a critical role in ensuring that employers provide a safe and healthy working environment for their employees.
+
+</details>
+
+<details>
+
 <summary> <b> OSHA Bloodborne Pathogen Regulations: (click to expand/collapse) </b> </summary> <br>
 
 The Occupational Safety and Health Administration (OSHA) is a U.S. agency responsible for the enforcement of safety and health legislation. One of the standards that OSHA enforces is the Bloodborne Pathogens standard (29 CFR 1910.1030), which is aimed at protecting workers against the health hazards caused by bloodborne pathogens.
