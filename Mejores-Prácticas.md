@@ -278,6 +278,31 @@ Además, es importante seguir las precauciones universales, que es un enfoque de
 </details>
 
 <details>
+<summary> <b> OSHA, o la Administración de Seguridad y Salud Ocupacional: (haga clic para expandir/contraer) </b> </summary> <br>
+OSHA, o la Administración de Seguridad y Salud Ocupacional, es una agencia del Departamento de Trabajo de los Estados Unidos. Fue creada en 1970 por el Acta de Seguridad y Salud Ocupacional, firmada como ley por el presidente Richard M. Nixon. La misión de OSHA es garantizar condiciones de trabajo seguras y saludables para hombres y mujeres trabajadores mediante la definición y aplicación de estándares, y proporcionando capacitación, divulgación, educación y asistencia.
+
+Las siete funciones principales de OSHA son:
+
+Definir Estándares: OSHA desarrolla estándares de salud y seguridad que los empleadores deben seguir para garantizar la salud y seguridad de sus empleados.
+
+Inspección: OSHA realiza inspecciones en el lugar de trabajo para asegurarse de que los empleadores estén cumpliendo con los estándares establecidos. Estas inspecciones pueden ser programadas o podrían ser el resultado de una violación reportada o un incidente en el lugar de trabajo.
+
+Aplicación: Cuando se encuentra que un lugar de trabajo está en violación de los estándares de OSHA, OSHA tiene la autoridad para emitir citaciones y multas, y puede requerir que el lugar de trabajo corrija las violaciones.
+
+Capacitación y Educación: OSHA proporciona programas de capacitación para mejorar el conocimiento sobre seguridad y salud ocupacional. También proporcionan materiales educativos y recursos.
+
+Divulgación: OSHA realiza divulgaciones para informar y educar a empleadores y trabajadores sobre la seguridad y la salud en el lugar de trabajo, a menudo proporcionando orientación sobre el cumplimiento de los estándares de OSHA.
+
+Establecimiento de Asociaciones y Alianzas: OSHA trabaja con empresas, asociaciones comerciales, sindicatos y otros grupos para aprovechar recursos y experiencia para desarrollar herramientas de asistencia para el cumplimiento y compartir información con empleadores y empleados para ayudar a prevenir lesiones y enfermedades en el lugar de trabajo.
+
+Servicios de Consulta: OSHA ofrece consejos gratuitos y confidenciales a pequeñas y medianas empresas, proporcionando asesoramiento confiable y personalizado sobre problemas de seguridad y salud en el lugar de trabajo.
+
+Al llevar a cabo estas funciones, OSHA juega un papel crítico en garantizar que los empleadores proporcionen un ambiente de trabajo seguro y saludable para sus empleados.
+
+</details>
+
+
+<details>
 <summary> <b> Regulaciones de OSHA sobre Patógenos Transmitidos por la Sangre: (haga clic para expandir/colapsar) </b> </summary> <br>
 
 La Administración de Seguridad y Salud Ocupacional (OSHA) es una agencia de los EE. UU. responsable de hacer cumplir la legislación de seguridad y salud. Una de las normas que aplica OSHA es la norma sobre patógenos transmitidos por la sangre (29 CFR 1910.1030), que tiene como objetivo proteger a los trabajadores contra los riesgos para la salud causados por los patógenos transmitidos por la sangre.
