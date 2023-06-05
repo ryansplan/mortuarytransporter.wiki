@@ -251,7 +251,38 @@ Los patógenos transmitidos por la sangre son microorganismos infecciosos presen
 
 Estos patógenos incluyen, pero no se limitan a, hepatitis B (HBV), hepatitis C (HCV) y el virus de la inmunodeficiencia humana (VIH), que es el virus que causa el SIDA.
 
-Estos patógenos son una preocupación seria para las personas que trabajan en profesiones que los ponen en contacto con la sangre humana u otros materiales potencialmente infecciosos (OPIM), como ciertos fluidos corporales.
+Estos patógenos son una preocupación seria para las personas que trabajan en profesiones que les ponen en contacto con sangre humana u Otros Materiales Potencialmente Infecciosos (OPIM), como ciertos fluidos corporales que pueden portar agentes infecciosos como el VIH, la Hepatitis B y la Hepatitis C.
+
+OPIM puede incluir los siguientes fluidos corporales humanos:
+
+* Semen
+* Secreciones vaginales
+* Líquido cefalorraquídeo
+* Líquido sinovial
+* Líquido pleural
+* Líquido pericardial
+* Líquido peritoneal
+* Líquido amniótico
+* Saliva en procedimientos dentales
+* Cualquier fluido corporal que esté visiblemente contaminado con sangre
+* Cualquier fluido corporal en situaciones donde es difícil o imposible diferenciar entre los fluidos corporales.
+
+Además, OPIM puede incluir:
+
+* Cualquier tejido u órgano no fijado (distinto a la piel intacta) de un humano (vivo o muerto)
+* Cultivos de células o tejidos que contienen VIH, cultivos de órganos y medios de cultivo o soluciones que contienen VIH o VHB; y sangre, órganos u otros tejidos de animales experimentales infectados con VIH o VHB.
+
+Los fluidos corporales que NO se consideran OPIM incluyen:
+
+* Heces
+* Secreciones nasales
+* Esputo
+* Sudor
+* Lágrimas
+* Orina
+* Vómito
+
+A menos que estén visiblemente contaminados con sangre o estén ubicados en un lugar donde podría ser difícil diferenciar entre los fluidos corporales.
 
 Los transportadores de cadáveres, al igual que otros profesionales en las industrias de la salud y la funeraria, pueden estar en riesgo de exposición a patógenos transmitidos por la sangre durante su trabajo. Esto podría ocurrir cuando manejan cuerpos, particularmente si el cuerpo tiene heridas o si el transportador entra en contacto con fluidos corporales durante el curso de su trabajo.
 
