@@ -276,7 +276,38 @@ Every situation is unique, and the appropriate safety measures may vary dependin
 
 Bloodborne pathogens are infectious microorganisms present in human blood that can cause disease in humans. These pathogens include, but are not limited to, hepatitis B (HBV), hepatitis C (HCV), and human immunodeficiency virus (HIV), which is the virus that causes AIDS.
 
-These pathogens are a serious concern for individuals who work in professions that bring them into contact with human blood or other potentially infectious materials (OPIM), such as certain body fluids.
+These pathogens are a serious concern for individuals who work in professions that bring them into contact with human blood or other potentially infectious materials (OPIM), such as certain body fluids that may carry infectious agents such as HIV, Hepatitis B, and Hepatitis C.
+
+OPIM can include the following human body fluids:
+
+* Semen
+* Vaginal secretions
+* Cerebrospinal fluid
+* Synovial fluid
+* Pleural fluid
+* Pericardial fluid
+* Peritoneal fluid
+* Amniotic fluid
+* Saliva in dental procedures
+* Any body fluid that is visibly contaminated with blood
+* Any body fluid in situations where it is difficult or impossible to differentiate between body fluids.
+
+Additionally, OPIM can include:
+
+* Any unfixed tissue or organ (other than intact skin) from a human (living or dead)
+* HIV-containing cell or tissue cultures, organ cultures, and HIV or HBV containing culture medium or other solutions; and blood, organs, or other tissues from experimental animals infected with HIV or HBV.
+
+Body fluids that are NOT considered OPIM include:
+
+* Feces
+* Nasal secretions
+* Sputum
+* Sweat
+* Tears
+* Urine
+* Vomitus
+
+Unless they are visibly contaminated with blood or are located in a place where it might be difficult to differentiate between body fluids.
 
 Mortuary transporters, like other professionals in the healthcare and mortuary industries, may be at risk of exposure to bloodborne pathogens during their work. This could occur when they handle bodies, particularly if the body has wounds or if the transporter comes into contact with body fluids during the course of their work.
 
