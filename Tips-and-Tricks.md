@@ -323,6 +323,31 @@ By carrying out these functions, OSHA plays a critical role in ensuring that emp
 
 <details>
 
+<summary> <b> OSHA and Sharps: (click to expand/collapse) </b> </summary> <br>
+
+"Sharps" refer to any objects that can puncture or cut the skin and potentially expose healthcare workers and others to infectious materials. This includes a range of items used in healthcare settings such as:
+
+* Needles, including hypodermic needles, acupuncture needles, and tattoo needles
+
+* Scalpels and other surgical instruments
+
+* Glass or capillary tubes
+
+* Razor blades
+
+* Suture needles
+
+* Lancets used in fingerstick procedures to obtain drops of blood for testing
+
+* Broken glassware or plasticware
+
+OSHA has specific guidelines to reduce needlestick and sharps injuries due to their potential to cause infections from bloodborne pathogens like Hepatitis B, Hepatitis C, and HIV. Some key elements include the use of safer needle devices, proper sharps disposal containers, and personal protective equipment (PPE).
+
+</details>
+
+
+<details>
+
 <summary> <b> OSHA Bloodborne Pathogen Regulations: (click to expand/collapse) </b> </summary> <br>
 
 The Occupational Safety and Health Administration (OSHA) is a U.S. agency responsible for the enforcement of safety and health legislation. One of the standards that OSHA enforces is the Bloodborne Pathogens standard (29 CFR 1910.1030), which is aimed at protecting workers against the health hazards caused by bloodborne pathogens.
