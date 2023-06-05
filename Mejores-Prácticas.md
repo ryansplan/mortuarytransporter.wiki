@@ -279,25 +279,49 @@ Además, es importante seguir las precauciones universales, que es un enfoque de
 
 <details>
 <summary> <b> OSHA, o la Administración de Seguridad y Salud Ocupacional: (haga clic para expandir/contraer) </b> </summary> <br>
+
 OSHA, o la Administración de Seguridad y Salud Ocupacional, es una agencia del Departamento de Trabajo de los Estados Unidos. Fue creada en 1970 por el Acta de Seguridad y Salud Ocupacional, firmada como ley por el presidente Richard M. Nixon. La misión de OSHA es garantizar condiciones de trabajo seguras y saludables para hombres y mujeres trabajadores mediante la definición y aplicación de estándares, y proporcionando capacitación, divulgación, educación y asistencia.
 
 Las siete funciones principales de OSHA son:
 
-Definir Estándares: OSHA desarrolla estándares de salud y seguridad que los empleadores deben seguir para garantizar la salud y seguridad de sus empleados.
+1. Definir Estándares: OSHA desarrolla estándares de salud y seguridad que los empleadores deben seguir para garantizar la salud y seguridad de sus empleados.
 
-Inspección: OSHA realiza inspecciones en el lugar de trabajo para asegurarse de que los empleadores estén cumpliendo con los estándares establecidos. Estas inspecciones pueden ser programadas o podrían ser el resultado de una violación reportada o un incidente en el lugar de trabajo.
+2. Inspección: OSHA realiza inspecciones en el lugar de trabajo para asegurarse de que los empleadores estén cumpliendo con los estándares establecidos. Estas inspecciones pueden ser programadas o podrían ser el resultado de una violación reportada o un incidente en el lugar de trabajo.
 
-Aplicación: Cuando se encuentra que un lugar de trabajo está en violación de los estándares de OSHA, OSHA tiene la autoridad para emitir citaciones y multas, y puede requerir que el lugar de trabajo corrija las violaciones.
+3. Aplicación: Cuando se encuentra que un lugar de trabajo está en violación de los estándares de OSHA, OSHA tiene la autoridad para emitir citaciones y multas, y puede requerir que el lugar de trabajo corrija las violaciones.
 
-Capacitación y Educación: OSHA proporciona programas de capacitación para mejorar el conocimiento sobre seguridad y salud ocupacional. También proporcionan materiales educativos y recursos.
+4. Capacitación y Educación: OSHA proporciona programas de capacitación para mejorar el conocimiento sobre seguridad y salud ocupacional. También proporcionan materiales educativos y recursos.
 
-Divulgación: OSHA realiza divulgaciones para informar y educar a empleadores y trabajadores sobre la seguridad y la salud en el lugar de trabajo, a menudo proporcionando orientación sobre el cumplimiento de los estándares de OSHA.
+5. Divulgación: OSHA realiza divulgaciones para informar y educar a empleadores y trabajadores sobre la seguridad y la salud en el lugar de trabajo, a menudo proporcionando orientación sobre el cumplimiento de los estándares de OSHA.
 
-Establecimiento de Asociaciones y Alianzas: OSHA trabaja con empresas, asociaciones comerciales, sindicatos y otros grupos para aprovechar recursos y experiencia para desarrollar herramientas de asistencia para el cumplimiento y compartir información con empleadores y empleados para ayudar a prevenir lesiones y enfermedades en el lugar de trabajo.
+6. Establecimiento de Asociaciones y Alianzas: OSHA trabaja con empresas, asociaciones comerciales, sindicatos y otros grupos para aprovechar recursos y experiencia para desarrollar herramientas de asistencia para el cumplimiento y compartir información con empleadores y empleados para ayudar a prevenir lesiones y enfermedades en el lugar de trabajo.
 
-Servicios de Consulta: OSHA ofrece consejos gratuitos y confidenciales a pequeñas y medianas empresas, proporcionando asesoramiento confiable y personalizado sobre problemas de seguridad y salud en el lugar de trabajo.
+7. Servicios de Consulta: OSHA ofrece consejos gratuitos y confidenciales a pequeñas y medianas empresas, proporcionando asesoramiento confiable y personalizado sobre problemas de seguridad y salud en el lugar de trabajo.
 
 Al llevar a cabo estas funciones, OSHA juega un papel crítico en garantizar que los empleadores proporcionen un ambiente de trabajo seguro y saludable para sus empleados.
+
+</details>
+
+<details>
+<summary> <b> OSHA y Objetos Cortopunzantes: (haga clic para expandir/colapsar) </b> </summary> <br>
+
+"Objetos cortopunzantes" se refiere a cualquier objeto que pueda perforar o cortar la piel y potencialmente exponer a los trabajadores de la salud y a otros a materiales infecciosos. Esto incluye una variedad de elementos utilizados en entornos de atención médica, como:
+
+Agujas, incluyendo agujas hipodérmicas, agujas de acupuntura y agujas de tatuaje
+
+Bisturíes y otros instrumentos quirúrgicos
+
+Tubos de vidrio o capilares
+
+Hojas de afeitar
+
+Agujas de sutura
+
+Lancetas utilizadas en procedimientos de punción digital para obtener gotas de sangre para pruebas
+
+Vidrio o plástico roto
+
+OSHA tiene pautas específicas para reducir las lesiones por agujas y objetos cortopunzantes debido a su potencial para causar infecciones por patógenos transmitidos por la sangre como Hepatitis B, Hepatitis C y VIH. Algunos elementos clave incluyen el uso de dispositivos de agujas más seguros, contenedores adecuados para la eliminación de objetos cortopunzantes y equipo de protección personal (EPP).
 
 </details>
 
