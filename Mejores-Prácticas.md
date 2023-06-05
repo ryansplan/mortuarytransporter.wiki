@@ -247,9 +247,8 @@ Cada situación es única, y las medidas de seguridad apropiadas pueden variar d
 
 <details>
 <summary> <b> Patógenos transmitidos por la sangre y el transportador de cadáveres: (haga clic para expandir/colapsar) </b> </summary> <br>
-Los patógenos transmitidos por la sangre son microorganismos infecciosos presentes en la sangre humana que pueden causar enfermedades en los humanos. 
 
-Estos patógenos incluyen, pero no se limitan a, hepatitis B (HBV), hepatitis C (HCV) y el virus de la inmunodeficiencia humana (VIH), que es el virus que causa el SIDA.
+Los patógenos transmitidos por la sangre son microorganismos infecciosos presentes en la sangre humana que pueden causar enfermedades en los humanos. 
 
 Estos patógenos son una preocupación seria para las personas que trabajan en profesiones que les ponen en contacto con sangre humana u Otros Materiales Potencialmente Infecciosos (OPIM), como ciertos fluidos corporales que pueden portar agentes infecciosos como el VIH, la Hepatitis B y la Hepatitis C.
 
