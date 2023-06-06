@@ -576,7 +576,7 @@ Aquí hay algunas consideraciones:
 
 * Ropa Protectora: Dado que estás manejando individuos fallecidos, también es importante tener ropa protectora. Esto puede incluir guantes, mascarillas o protectores faciales, batas o monos, y potencialmente cubiertas para zapatos. Esta ropa protectora puede ayudarte a protegerte de posibles biohazardos.
 
-* Calzado Cómodo, Práctico, Soporte, Ortopédico y/o Botas de Trabajo: Dado que el trabajo puede implicar levantar objetos pesados y largos períodos de estar de pie o caminar, es clave tener un calzado cómodo y práctico. Calzado y botas de trabajo para proteger y estabilizar tu espalda. El calzado también debe ser cerrado por razones de seguridad. Invierte en un buen par de botas de trabajo formales y ortopédicas.
+* Calzado Ortopédico Cómodo, Práctico y de Soporte: Dado que el trabajo puede implicar levantar objetos pesados y largos períodos de estar de pie o caminar, un calzado cómodo y práctico es clave. Calzado para proteger y estabilizar tu espalda y rodillas. El calzado también debe ser de punta cerrada por razones de seguridad. Invierte en un buen par de calzado formal y ortopédico.
 
 * Identificación: Algunas formas de identificación, como una insignia, podrían ser necesarias, especialmente cuando se trabaja en hospitales u otras instalaciones similares.
 
