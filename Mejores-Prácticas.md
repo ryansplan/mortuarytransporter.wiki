@@ -451,11 +451,11 @@ Aquí están los elementos clave de la norma de formaldehído:
 
 * Protección Respiratoria y Equipo de Protección Personal (PPE): Cuando los controles de ingeniería y prácticas de trabajo no pueden reducir los niveles de formaldehído a los límites permitidos, los empleadores deben proporcionar a los trabajadores respiradores adecuados. Además, puede ser necesario ropa protectora, gafas y guantes para prevenir el contacto con la piel y los ojos.
 
-* Vigilancia Médica: Si un trabajador está expuesto al formaldehído en el nivel de acción o superior, o si el trabajador desarrolla signos y síntomas de sobreexposición al formaldehído, el empleador debe ofrecer un programa de vigilancia médica al trabajador.
+* Vigilancia Médica: Si un trabajador está expuesto al formaldehído en el nivel de acción o superior, o si el trabajador desarrolla signos y síntomas de sobreexposición al formaldehído, el empleador debe ofrecer un programa de vigilancia médica al trabajador. El programa de vigilancia médica incluye capacitación, educación y mantenimiento de registros.
 
-* Capacitación y Educación: Los empleadores están obligados a capacitar a todos los trabajadores que están expuestos a concentraciones de formaldehído de 0.1 ppm o más en el momento de la asignación inicial del trabajo y siempre que se introduzca una nueva exposición al formaldehído en el área de trabajo. La capacitación debe incluir información sobre los riesgos para la salud asociados con la exposición al formaldehído, el propósito de la vigilancia médica, una descripción de las operaciones donde está presente el formaldehído e instrucciones sobre el uso y las limitaciones del PPE.
+>>Capacitación y Educación: Los empleadores están obligados a capacitar a todos los trabajadores que están expuestos a concentraciones de formaldehído de 0.1 ppm o más en el momento de la asignación inicial del trabajo y siempre que se introduzca una nueva exposición al formaldehído en el área de trabajo. La capacitación debe incluir información sobre los riesgos para la salud asociados con la exposición al formaldehído, el propósito de la vigilancia médica, una descripción de las operaciones donde está presente el formaldehído e instrucciones sobre el uso y las limitaciones del PPE.
 
-* Registro: Los empleadores están obligados a mantener registros precisos de la exposición de los empleados al formaldehído y la vigilancia médica.
+>>Registro: Los empleadores están obligados a mantener registros precisos de la exposición de los empleados al formaldehído y la vigilancia médica.
 
 * Situaciones de Emergencia: La norma también cubre los requisitos para las emergencias, como derrames accidentales, fugas u otras ocurrencias inesperadas que puedan resultar en una liberación incontrolada de formaldehído.
 
