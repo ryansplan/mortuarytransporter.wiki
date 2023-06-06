@@ -476,11 +476,11 @@ Here are the key elements of the Formaldehyde standard:
 
 * Respiratory Protection and Personal Protective Equipment (PPE): When engineering and work practice controls cannot reduce formaldehyde levels to below permissible limits, employers must provide workers with appropriate respirators. In addition, protective clothing, eyewear, and gloves may be necessary to prevent skin and eye contact.
 
-* Medical Surveillance: If a worker is exposed to formaldehyde at the action level or above, or if the worker develops signs and symptoms of overexposure to formaldehyde, the employer must offer a medical surveillance program to the worker.
+* Medical Surveillance: If a worker is exposed to formaldehyde at the action level or above, or if the worker develops signs and symptoms of overexposure to formaldehyde, the employer must offer a medical surveillance program to the worker. The medical surveillance program includes training and education, and recordkeeping. 
 
-* Training and Education: Employers are required to train all workers who are exposed to formaldehyde concentrations of 0.1 ppm or more at the time of initial job assignment and whenever a new exposure to formaldehyde is introduced into the work area. The training must include information about the health hazards associated with formaldehyde exposure, the purpose of medical surveillance, a description of operations where formaldehyde is present, and instructions on the use and limitations of PPE.
+>>Training and Education: Employers are required to train all workers who are exposed to formaldehyde concentrations of 0.1 ppm or more at the time of initial job assignment and whenever a new exposure to formaldehyde is introduced into the work area. The training must include information about the health hazards associated with formaldehyde exposure, the purpose of medical surveillance, a description of operations where formaldehyde is present, and instructions on the use and limitations of PPE.
 
-* Recordkeeping: Employers are required to keep accurate records of employee exposure to formaldehyde and medical surveillance.
+>>Recordkeeping: Employers are required to keep accurate records of employee exposure to formaldehyde and medical surveillance.
 
 * Emergency Situations: The standard also covers requirements for emergencies such as accidental spills, leaks, or other unexpected occurrences that may result in an uncontrolled release of formaldehyde.
 
