@@ -672,7 +672,7 @@ Starting a mortuary transport business involves several steps, including plannin
 
 >>>Provide Value: Explain how your services can make their jobs easier. Perhaps you offer around-the-clock transportation, or you have specialized training or equipment that sets you apart from others.
 
->>>>Compliance with OSHA standards: Having training in Occupational Safety and Health Administration (OSHA) standards shows that you prioritize safety and adhere to the highest standards. This is particularly important given that you will be handling biohazardous materials. In some cases, it might be mandatory to have this training.
+>>>>Compliance with OSHA standards: Having training in Occupational Safety and Health Administration (OSHA) standards shows that you prioritize safety and adhere to the highest standards. This is particularly important given that you will be handling biohazardous materials. In some cases, it might be mandatory to have this training. So, when reaching out to potential clients, emphasizing your training, licenses, and adherence to OSHA standards can be a significant part of your value proposition. It can reassure them that the deceased will be handled respectfully and safely, and that your business operates in full compliance with all relevant regulations.
 
 >>>Networking Events: Attend industry events such as conferences and trade shows to meet potential clients and collaborators. Participate in workshops and seminars related to your industry to keep updated with the latest trends and meet like-minded individuals.
 
@@ -690,9 +690,5 @@ Remember, networking is not about selling your services, but about building rela
 8.	Pricing: Determine a competitive but profitable pricing strategy for your services.
 
 Remember, regulations and requirements can vary greatly by location, so it's important to do thorough research and consider consulting with a legal professional or a business advisor.
-
-
-
-
 
 </details>
