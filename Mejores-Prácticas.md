@@ -221,7 +221,7 @@ Mantenga el Respeto: Como siempre, la tarea debe realizarse con el máximo respe
 <summary> <b> Prácticas de Higiene y Seguridad: (haga clic para expandir/contraer) </b> </summary> <br>
 Aquí están algunas prácticas de higiene y seguridad claves para transportadores de cadáveres:
 
-* Use Equipo de Protección Personal (EPP): Los transportadores siempre deben usar el EPP apropiado, incluyendo guantes, protectores faciales o gafas, máscaras y posiblemente batas o trajes protectores. Esto ayuda a prevenir el contacto con cualquier fluido corporal y protege contra la infección potencial.
+* Use Equipo de Protección Personal (EPP): Los transportistas siempre deben usar el EPP apropiado, que incluye guantes de nitrilo, protectores faciales o gafas, mascarillas y posiblemente batas o trajes protectores. Esto ayuda a prevenir el contacto con cualquier fluido corporal y protege contra posibles infecciones.
 
 * Usa Calzado Ortopédico de Calidad: Invertir en un par de calzado ortopédico de calidad puede ayudarte a mantener el equilibrio, apoyar tu espalda y prevenir resbalones. Nota: Aunque un soporte para la espalda puede proporcionar apoyo adicional para la parte inferior de tu espalda durante el levantamiento de cargas pesadas, no es un sustituto de las técnicas de levantamiento adecuadas ni de usar calzado de calidad que proteja tu espalda. Los protectores de espalda están generalmente diseñados para un uso temporal y a corto plazo. Por lo general, no se supone que se deben usar todo el tiempo. El uso prolongado podría debilitar potencialmente los músculos de la espalda, ya que se vuelven dependientes del soporte del cinturón. Invierte en un par de calzado ortopédico de gran calidad que protegerá tu espalda y tus rodillas.
 
