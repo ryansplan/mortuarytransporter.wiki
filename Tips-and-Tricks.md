@@ -385,7 +385,7 @@ Here are the key components of the OSHA Bloodborne Pathogens regulations:
 
 * Engineering and Work Practice Controls: These are the primary means of eliminating or minimizing employee exposure and include the use of safer medical devices, such as needleless systems and sharps with engineered sharps injury protection.
 
-* Personal Protective Equipment (PPE): When occupational exposure remains after institution of engineering and work practice controls, the employer must provide, at no cost to the employee, appropriate personal protective equipment such as gloves, gowns, laboratory coats, face shields or masks, and eye protection.
+* Personal Protective Equipment (PPE): When occupational exposure remains after institution of engineering and work practice controls, the employer must provide, at no cost to the employee, appropriate personal protective equipment such as nitrile gloves, gowns, laboratory coats, face shields or masks, and eye protection.
 
 * Housekeeping: The employer must ensure that the worksite is maintained in a clean and sanitary condition.
 
