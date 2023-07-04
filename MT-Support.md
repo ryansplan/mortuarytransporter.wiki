@@ -1,6 +1,6 @@
 * [Soporte de TF](https://github.com/ryansplan/mortuarytransporter/wiki/Soporte-de-TF)
 
-# Welcome to the Mortuary Transporter (MT) Support Page
+# Welcome to the Mortuary Transport (MT) Support Page
 
 ## Introduction
 
@@ -14,7 +14,7 @@ By incorporating this multilingual form tailored to the needs of the funeral sec
 
 ## Getting Started
 
-1. Launch the Mortuary Transporter app from your home screen. No log in required. 
+1. Launch the Mortuary Transport app from your home screen. No log in required. 
 1. Tap on the 'Schedule Transport' on the main screen to be taken to the Schedule Transport screen where a pre-created transport form displays.
 
 **Note:** Click the language button at the top to switch from English to Spanish to French, and back. Currently English, French and Spanish are only available.  
@@ -108,7 +108,7 @@ Figure: Schedule Transport screen
 ### Frequently Asked Questions (FAQs)
 
 **What is the purpose of MT?**<br><br> 
-The purpose of the Mortuary Transporter (MT) app is to improve communication between deathcare professionals by addressing the existing communication gap for mortuary transporters. The deathcare industry often faces challenges in coordinating and scheduling transport services due to the time-sensitive nature of the tasks and the need for accurate, detailed information. This communication gap can lead to inefficiencies, delays, and increased stress for all parties involved.
+The purpose of the Mortuary Transport (MT) app is to improve communication between deathcare professionals by addressing the existing communication gap for mortuary transporters. The deathcare industry often faces challenges in coordinating and scheduling transport services due to the time-sensitive nature of the tasks and the need for accurate, detailed information. This communication gap can lead to inefficiencies, delays, and increased stress for all parties involved.
 
 MT aims to bridge this gap by providing a streamlined, user-friendly platform that enables seamless communication and scheduling of mortuary transport services. By simplifying the process and centralizing information exchange through the app, professionals can more efficiently coordinate and manage their transport needs. This leads to better overall service, improved collaboration, and ultimately, a more effective and compassionate deathcare experience.
 
