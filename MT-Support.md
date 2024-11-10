@@ -4,7 +4,7 @@
 
 ## Introduction
 
-The purpose of this support page is to help users resolve issues or find answers to their questions.
+The purpose of this support page is to help you resolve issues or find answers to your questions.
 
 ## Background
 
