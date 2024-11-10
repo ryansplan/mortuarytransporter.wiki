@@ -138,7 +138,7 @@ Try restarting the app, clearing cache, or reinstalling the app.
 Check your internet connections.
 
 ### Updates and New Features
-A pre-created mortuary transport form in English, Spanish, and French for deathcare professionals.
+A pre-created mortuary transport form in many languages for deathcare professionals.
 
 ### Contact Us
 ryansplan@gmail.com
