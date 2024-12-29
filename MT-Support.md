@@ -1,6 +1,6 @@
 * [Soporte de TF](https://github.com/ryansplan/mortuarytransporter/wiki/Soporte-de-TF)
 
-# Welcome to the Mortuary Transport (MT) Support Page
+# Welcome to the MortuaryTransporter Support Page
 
 ## Introduction
 
@@ -8,7 +8,7 @@ The purpose of this support page is to help you resolve issues or find answers t
 
 ## Background
 
-This multilingual, pre-created mortuary transport form is specifically designed for deathcare professionals to facilitate communication and coordination among industry stakeholders. Available in French, English, Mandarin, and Spanish, it enables professionals from various linguistic regions to easily share essential information and efficiently plan deceased transport.
+This multilingual, pre-created mortuary transport form is specifically designed for deathcare professionals to facilitate communication and coordination among industry stakeholders. Available in many languages, it enables professionals from various linguistic regions to easily share essential information and efficiently plan deceased transport.
 
 By incorporating this multilingual form tailored to the needs of the funeral sector, professionals can overcome language and cultural barriers, thereby improving collaboration and efficiency in transport management. This not only helps reduce potential errors but also ensures faster, higher quality, and more compassionate service for bereaved families.
 
@@ -25,7 +25,7 @@ To schedule a transport in the pre-created form,
 1. Tap on the 'Schedule' button to be taken to your SMS text message screen with all the needed transport information once complete.  
 1. Send your SMS text message (if satisfied) with the details provided to the mortuary transporter. 
 
-**Note:** If needed, you can edit transport details directly on your SMS screen. Copy and paste the transport details from your SMS to your desired location. MT does not save, store, or sell transport data. 
+**Note:** If needed, you can edit transport details directly on your SMS screen. Copy and paste the transport details from your SMS to your desired location. MortuaryTransporter does not save, store, or sell transport data. 
 
 <u><b>Schedule Transport screen fields and definitions:</u></b>  
 
@@ -107,21 +107,21 @@ Figure: Schedule Transport screen
 
 ### Frequently Asked Questions (FAQs)
 
-**What is the purpose of MT?**<br><br> 
-The purpose of the Mortuary Transport (MT) app is to improve communication between deathcare professionals by addressing the existing communication gap for mortuary transporters. The deathcare industry often faces challenges in coordinating and scheduling transport services due to the time-sensitive nature of the tasks and the need for accurate, detailed information. This communication gap can lead to inefficiencies, delays, and increased stress for all parties involved.
+**What is the purpose of MortuaryTransporter?**<br><br> 
+The purpose of the MortuaryTransporter app is to improve communication between deathcare professionals by addressing the existing communication gap for mortuary transporters. The deathcare industry often faces challenges in coordinating and scheduling transport services due to the time-sensitive nature of the tasks and the need for accurate, detailed information. This communication gap can lead to inefficiencies, delays, and increased stress for all parties involved.
 
-MT aims to bridge this gap by providing a streamlined, user-friendly platform that enables seamless communication and scheduling of mortuary transport services. By simplifying the process and centralizing information exchange through the app, professionals can more efficiently coordinate and manage their transport needs. This leads to better overall service, improved collaboration, and ultimately, a more effective and compassionate deathcare experience.
+MortuaryTransporter aims to bridge this gap by providing a streamlined, user-friendly platform that enables seamless communication and scheduling of mortuary transport services. By simplifying the process and centralizing information exchange through the app, professionals can more efficiently coordinate and manage their transport needs. This leads to better overall service, improved collaboration, and ultimately, a more effective and compassionate deathcare experience.
 
-By focusing on the unique needs of the deathcare industry and addressing the specific challenges faced by mortuary transporters, MT not only enhances communication but also contributes to the overall improvement of the industry as a whole.
+By focusing on the unique needs of the deathcare industry and addressing the specific challenges faced by mortuary transporters, MortuaryTransporter not only enhances communication but also contributes to the overall improvement of the industry as a whole.
 
-**Is MT HIPAA compliant?**<br><br>
+**Is MortuatyTransporter HIPAA compliant?**<br><br>
 Deathcare professionals are not explicitly exempt from the Health Insurance Portability and Accountability Act (HIPAA); however, they are typically not considered 'covered entities' under the regulations. While they handle some protected health information during their work, HIPAA's Privacy Rule permits the disclosure of PHI to deathcare professionals as necessary for them to perform their responsibilities. This allowance ensures that deathcare professionals can efficiently coordinate their services without violating HIPAA's privacy protections.
 
 **Does the app collect, save, store, or sell user data?**<br><br> 
-MT is designed with user privacy as a top priority. As such, we do not collect, save, store, or sell any user data, including PHI. This approach ensures that we maintain the highest level of privacy for our users and align with industry standards such as HIPAA. Mortuary transport details are communicated, saved, and stored between deathcare professionals only. 
+MortuaryTransporter is designed with user privacy as a top priority. As such, we do not collect, save, store, or sell any user data, including PHI. This approach ensures that we maintain the highest level of privacy for our users and align with industry standards such as HIPAA. Mortuary transport details are communicated, saved, and stored between deathcare professionals only. 
 
 **Can I use the app without an internet connection?**<br><br>
-MT's core functionality depends on SMS, it can work in situations where an internet connection is unavailable, but a cellular network is accessible. In other words, MT can be used in "offline" scenarios as long as your device has cellular network coverage for SMS. However, if your device has no network coverage at all, neither internet nor cellular, MT may not be fully functional.
+MortuaryTransporter's core functionality depends on SMS, messaging apps, and email, it can work in situations where an internet connection is unavailable, but a cellular network is accessible. In other words, MortuaryTransporter can be used in "offline" scenarios as long as your device has cellular network coverage for SMS. However, if your device has no network coverage at all, neither internet nor cellular, MortuaryTransporter may not be fully functional.
 
 **How do I change my app's display settings?**<br><br>
 There are no display settings. There is only the mortuary transporter form that can be updated and modified to accommodate deathcare professional needs. 
