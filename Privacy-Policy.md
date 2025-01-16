@@ -2,7 +2,7 @@
 
 Last updated: 05/01/2023
 
-MortuaryTransport ("MT", "us", "we", or "our") operates the MT mobile application (the "Service").
+MortuaryTransport ("us", "we", or "our") operates the MortuaryTransporter mobile application (the "Service").
 
 This page informs you of our policies regarding the collection, use, and disclosure of personal data when you use our Service and the choices you have associated with that data.
 
