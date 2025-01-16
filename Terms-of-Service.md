@@ -13,7 +13,7 @@ We grant you a limited, non-exclusive, non-transferable, revocable license to us
 All content, features, and functionality of the Service, including text, graphics, logos, and software, are owned by MortuaryTransport or its licensors and are protected by intellectual property laws. You may not copy, modify, distribute, or create derivative works from any part of the Service without our explicit permission.
 
 ## 5. Privacy
-Use of the Service is also governed by our Privacy Policy, which is incorporated into these Terms by reference.
+Use of the Service is also governed by our [Privacy Policy](https://github.com/ryansplan/mortuarytransporter/wiki/Privacy-Policy), which is incorporated into these Terms by reference.
 
 ## 6. Disclaimer of Warranties
 Your use of the Service is at your sole risk. The Service is provided on an “AS IS” and “AS AVAILABLE” basis without warranties of any kind, whether express or implied. We do not warrant that the Service will meet your requirements or that it will be uninterrupted, error-free, secure, or free of viruses or other harmful components.
@@ -34,4 +34,4 @@ These Terms shall be governed by and construed in accordance with the laws of th
 We may update our Terms from time to time. We will notify you of any changes by posting the new Terms on this page. Your continued use of the Service after the changes take effect indicates your acceptance of the revised Terms.
 
 ## 12. Contact Us
-If you have any questions about these Terms, please contact us at: ryansplan@hmail.com
+If you have any questions about these Terms, please contact us at: ryansplan@gmail.com
