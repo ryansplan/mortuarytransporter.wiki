@@ -1,26 +1,27 @@
-Dènye Mizajou: 05/01/2023
+[Política de Privacidad](https://github.com/ryansplan/mortuarytransporter/wiki/Pol%C3%ADtica-de-Privacidad)
 
-Ryan Splan ("nou", "nou menm", oswa "nou an") opere aplikasyon mobil MT lan ("Sèvis la").
+Letzte Aktualisierung: 05/01/2023
 
-Paj sa a enfòme w sou politik nou yo konsènan koleksyon, itilizasyon, ak divilgasyon done pèsonèl lè w itilize Sèvis nou an ak chwa ou genyen anrapò ak done sa yo.
+[Ryan Splan](mailto:ryansplan@gmail.com) („uns“, „wir“ oder „unser“) betreibt die mobile Anwendung MortuaryTransporter (im Folgenden der „Service“).
 
-Nou pa kolekte okenn done pèsonèl.
+Diese Seite informiert Sie über unsere Richtlinien bezüglich der Erfassung, Verwendung und Offenlegung personenbezogener Daten, wenn Sie unseren Service nutzen, sowie über die Optionen, die Sie in Bezug auf diese Daten haben.
 
-Koleksyon Enfòmasyon ak Itilizasyon
-Nou pa kolekte okenn enfòmasyon pèsonèl nan men itilizatè Sèvis nou an.
+Wir erfassen keine personenbezogenen Daten.
 
-# Done Journal
-Nou pa kolekte okenn enfòmasyon ke aparèy mobil ou voye chak fwa w vizite Sèvis nou an ("Done Journal").
+# Erfassung und Verwendung von Informationen
+Wir erfassen keine persönlichen Informationen von Nutzern unseres Services.
+
+# Protokolldaten
+Wir erfassen keine Informationen, die Ihr Mobilgerät sendet, wenn Sie unseren Service besuchen („Protokolldaten“).
 
 # Cookies
-Sèvis nou an pa itilize cookies.
+Unser Service verwendet keine Cookies.
 
-# Founisè Sèvis
-Nou pa itilize konpayi twazyèm pati ak endividi pou fasilite Sèvis nou an, bay Sèvis la nan non nou, fè sèvis ki gen rapò ak Sèvis la, oswa ede nou analize kijan Sèvis nou an itilize.
+# Dienstleister
+Wir beschäftigen keine Drittanbieter oder Einzelpersonen, um unseren Service zu erleichtern, den Service in unserem Namen bereitzustellen, servicebezogene Leistungen zu erbringen oder uns dabei zu unterstützen, die Nutzung unseres Services zu analysieren.
 
-# Chanjman nan Politik Konfidansyalite sa a
-Nou ka mete ajou Politik Konfidansyalite nou an de tan zan tan. Nou pral enfòme w sou nenpòt chanjman lè nou poste nouvo Politik Konfidansyalite a sou paj sa a.
-Nou konseye w tcheke Politik Konfidansyalite sa a detanzantan pou nenpòt chanjman. Chanjman nan Politik Konfidansyalite sa a vin efikas lè yo afiche sou paj sa a.
+# Änderungen dieser Datenschutzrichtlinie
+Wir können unsere Datenschutzrichtlinie von Zeit zu Zeit aktualisieren. Wir werden Sie über eventuelle Änderungen informieren, indem wir die neue Datenschutzrichtlinie auf dieser Seite veröffentlichen. Wir empfehlen Ihnen, diese Datenschutzrichtlinie regelmäßig auf Änderungen zu überprüfen. Änderungen an dieser Datenschutzrichtlinie treten in Kraft, sobald sie auf dieser Seite veröffentlicht werden.
 
-# Kontakte Nou
-Si ou gen nenpòt kesyon sou Politik Konfidansyalite sa a, tanpri kontakte nou pa imel nan ryansplan@gmail.com.
+# Kontakt
+Wenn Sie Fragen zu dieser Datenschutzrichtlinie haben, kontaktieren Sie uns bitte per E-Mail unter ryansplan@gmail.com.
