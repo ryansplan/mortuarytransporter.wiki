@@ -1,27 +1,27 @@
-Dernière mise à jour : 01/05/2023
+[Política de Privacidad](https://github.com/ryansplan/mortuarytransporter/wiki/Pol%C3%ADtica-de-Privacidad)
 
-Ryan Splan (« nous », « notre ») exploite l'application mobile MT (le « Service »).
+Dernière mise à jour : 05/01/2023
 
-Cette page vous informe de nos politiques concernant la collecte, l'utilisation et la divulgation des données personnelles lorsque vous utilisez notre Service et des choix que vous avez associés à ces données.
+[Ryan Splan](mailto:ryansplan@gmail.com) (« nous », « notre » ou « nos ») gère l’application mobile MortuaryTransporter (ci-après le « Service »).
 
-Nous ne collectons aucune donnée personnelle
+Cette page vous informe de nos politiques relatives à la collecte, à l’utilisation et à la divulgation de vos données personnelles lorsque vous utilisez notre Service, ainsi que des choix que vous avez concernant ces données.
+
+Nous ne collectons aucune donnée personnelle.
 
 # Collecte et utilisation des informations
-Nous ne collectons aucune information personnelle des utilisateurs de notre Service.
+Nous ne recueillons aucune information personnelle auprès des utilisateurs de notre Service.
 
 # Données de journal
-Nous ne collectons pas les informations que votre appareil mobile envoie chaque fois que vous visitez notre Service (« Données de journal »).
+Nous ne collectons aucune information envoyée par votre appareil mobile lorsque vous utilisez notre Service (« Données de journal »).
 
 # Cookies
-Notre Service n'utilise pas de cookies.
+Notre Service n’utilise pas de cookies.
 
 # Fournisseurs de services
-Nous n'employons pas de sociétés tierces et d'individus pour faciliter notre Service, fournir le Service en notre nom, effectuer des services liés au Service ou nous aider à analyser comment notre Service est utilisé.
+Nous n’employons aucune entreprise ni aucun particulier tiers pour faciliter la prestation de notre Service, pour le fournir en notre nom, pour réaliser des services en rapport avec le Service ou pour nous aider à analyser l’utilisation de notre Service.
 
-# Modifications de cette politique de confidentialité
-Nous pouvons mettre à jour notre Politique de confidentialité de temps en temps. Nous vous informerons de toute modification en publiant la nouvelle Politique de confidentialité sur cette page.
+# Modifications de la présente Politique de confidentialité
+Nous pouvons mettre à jour notre Politique de confidentialité de temps à autre. Nous vous informerons de toute modification en publiant la nouvelle Politique de confidentialité sur cette page. Nous vous conseillons de consulter régulièrement cette Politique de confidentialité pour prendre connaissance des éventuels changements. Les modifications de la présente Politique de confidentialité prennent effet dès leur publication sur cette page.
 
-Il vous est conseillé de consulter régulièrement cette Politique de confidentialité pour prendre connaissance des éventuelles modifications. Les modifications apportées à cette Politique de confidentialité sont effectives lorsqu'elles sont publiées sur cette page.
-
-# Contactez-nous
-Si vous avez des questions concernant cette Politique de confidentialité, veuillez nous contacter par e-mail, [ryansplan@gmail.com](mailto:ryansplan@gmail.com).
+# Nous contacter
+Si vous avez des questions concernant cette Politique de confidentialité, veuillez nous contacter par e-mail à l’adresse suivante : ryansplan@gmail.com.
