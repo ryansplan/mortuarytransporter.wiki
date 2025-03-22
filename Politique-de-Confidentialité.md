@@ -1,6 +1,6 @@
 Dernière mise à jour : 01/05/2023
 
-Mortuary Transporter (« MT », « nous », « notre ») exploite l'application mobile MT (le « Service »).
+Ryan Splan (« nous », « notre ») exploite l'application mobile MT (le « Service »).
 
 Cette page vous informe de nos politiques concernant la collecte, l'utilisation et la divulgation des données personnelles lorsque vous utilisez notre Service et des choix que vous avez associés à ces données.
 
