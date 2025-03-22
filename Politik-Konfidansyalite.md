@@ -1,6 +1,6 @@
 Dènye Mizajou: 05/01/2023
 
-MortuaryTransport ("MT", "nou", "nou menm", oswa "nou an") opere aplikasyon mobil MT lan ("Sèvis la").
+Ryan Splan ("nou", "nou menm", oswa "nou an") opere aplikasyon mobil MT lan ("Sèvis la").
 
 Paj sa a enfòme w sou politik nou yo konsènan koleksyon, itilizasyon, ak divilgasyon done pèsonèl lè w itilize Sèvis nou an ak chwa ou genyen anrapò ak done sa yo.
 
