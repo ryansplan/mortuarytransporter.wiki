@@ -1,8 +1,8 @@
 Last updated: 05/11/2026
 
-[Ryan Splan](mailto:ryansplan@gmail.com) operates the Mortuary Transporter mobile application and related services.
+[Ryan Splan](mailto:ryansplan@gmail.com) operates the Mortuary T mobile application and related services.
 
-Mortuary Transporter is a workflow and collaboration app for mortuary transport operations. This Privacy Policy explains what information may be collected, how it is used, and how users may contact us about privacy questions.
+Mortuary T is a workflow and collaboration app for mortuary transport operations. This Privacy Policy explains what information may be collected, how it is used, and how users may contact us about privacy questions.
 
 # Information We Collect
 
