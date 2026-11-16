@@ -15,8 +15,20 @@ Podemos recopilar información que los usuarios ingresen en la aplicación o que
 - identificadores del dispositivo o del usuario que se utilizan para mantener los casos compartidos asociados con los participantes correspondientes;
 - información de ubicación o códigos Plus (Plus Codes), si el usuario decide utilizar funciones relacionadas con la ubicación;
 - comunicaciones con el equipo de soporte, si el usuario se pone en contacto por correo electrónico.
-Pedimos a los usuarios que no ingresen información médica, diagnósticos, números de Seguro Social, información sobre seguros ni otros datos sensibles, salvo que sean necesarios para el flujo de trabajo del traslado.
 
+**Qué se guarda en nuestro servidor.** Cuando usted inicia una primera
+llamada, el caso se crea en nuestro servidor y sus detalles se guardan allí
+mientras trabaja, lo comparta o no. Esto incluye información sobre la
+persona fallecida (como nombre, fecha de nacimiento, fecha y hora del
+fallecimiento, y detalles sobre su estado y las circunstancias), el
+familiar más cercano y otros contactos, las direcciones de recogida y
+entrega, notas y artículos del inventario y, en los casos compartidos, las
+firmas de los testigos y sus datos. Las coordenadas de ubicación solo se
+guardan si usted toca el botón de Plus Code.
+
+**Qué permanece en su dispositivo.** Los registros de Cumplimiento, el
+registro del vehículo, los registros de capacitación y los PDF exportados
+permanecen en su dispositivo, a menos que usted los comparta.
 # Cómo utilizamos la información
 
 Utilizamos la información para:
@@ -42,9 +54,11 @@ Podemos recurrir a proveedores para operar el Servicio, incluidos los que presta
 
 # Conservación de datos
 
-Conservamos la información sobre los casos y la colaboración durante el tiempo necesario para prestar el Servicio, brindar soporte a los usuarios, mantener registros, resolver problemas o cumplir obligaciones legales.
-
-Los usuarios pueden comunicarse con nosotros para solicitar la eliminación de información, con sujeción a los requisitos operativos, legales o de conservación de registros.
+**Conservación y eliminación.** Los datos de los casos se conservan hasta
+que se eliminan. Para solicitar la eliminación, envíe un correo a
+ryansplan@gmail.com con la referencia del caso. Eliminamos el caso en un
+plazo de 30 días y se lo confirmamos por correo. Los datos eliminados pueden
+permanecer en copias de seguridad hasta 7 días.
 
 # Seguridad
 
