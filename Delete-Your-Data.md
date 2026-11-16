@@ -15,3 +15,5 @@ locations, invitations and collaborator records.
 **What is kept:** deleted data may remain in server backups for up to 7
 days. Data on your own device (Compliance records, the Vehicle Log, training
 records and PDFs) is not affected; uninstalling the app removes it.
+
+Mortuary T is published by Ryan Splan
