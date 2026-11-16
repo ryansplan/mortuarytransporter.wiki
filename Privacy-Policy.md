@@ -1,4 +1,4 @@
-Last updated: 05/11/2026
+Last updated: 11/15/2026
 
 [Ryan Splan](mailto:ryansplan@gmail.com) operates the Mortuary T mobile application and related services.
 
@@ -17,7 +17,17 @@ We may collect information that users enter into the app or that is needed to pr
 - location or plus-code information if a user chooses to use location-related features;
 - support communications if a user emails support.
 
-We ask users not to enter medical, diagnosis, Social Security, insurance, or other sensitive information unless it is necessary for the transport workflow.
+**What is stored on our server.** When you start a First Call, the case is
+created on our server and its details are saved there as you work, whether
+or not you share it. This includes information about the deceased (such as
+name, date of birth, date and time of death, and condition and
+circumstance details), next of kin and other contacts, pickup and drop-off
+addresses, notes and inventory items, and, for shared cases, witness
+signatures and signer details. Location coordinates are saved only if you
+tap the Plus Code button.
+
+**What stays on your device.** Compliance records, the Vehicle Log, training
+records and exported PDFs stay on your device unless you share them.
 
 # How We Use Information
 
@@ -45,9 +55,10 @@ We may use service providers to operate the Service, including hosting, database
 
 # Data Retention
 
-We retain case and collaboration information for as long as needed to provide the Service, support users, maintain records, resolve issues, or comply with legal obligations.
-
-Users may contact us to request deletion of information, subject to operational, legal, or recordkeeping requirements.
+**Retention and deletion.** Case data is kept until it is deleted. To request
+deletion, email ryansplan@gmail.com with the case reference. We delete the
+case within 30 days and confirm by email. Deleted data may remain in backups
+for up to 7 days.
 
 # Security
 
