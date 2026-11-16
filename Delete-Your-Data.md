@@ -18,4 +18,4 @@ records and PDFs) is not affected; uninstalling the app removes it.
 
 **Who may request deletion:** For a shared case, only the case owner can request deletion, because it removes the case for everyone on it. We may reply to confirm before deleting.
 
-Mortuary T is published by Ryan Splan
+Mortuary T is published by Ryan Splan.
